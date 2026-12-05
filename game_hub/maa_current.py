@@ -388,7 +388,8 @@ def control_main():
                        str(SOURCE_ROOT/'assets/native/maa-control.ps1'), '-WindowHandle', str(handle),
                        '-Action',action,'-Endpoint',endpoint,'-InstanceId',snapshot['instance_id'],
                        '-HubUrl',base,'-RunId',run_id]
-            process = external_popen(command, creationflags=subprocess.CREATE_NO_WINDOW,
+            from .external_process import windows_powershell_env
+            process = external_popen(command, creationflags=subprocess.CREATE_NO_WINDOW, env=windows_powershell_env(),
                                      stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
             try:
                 raise SystemExit(process.wait(timeout=45))  # up to 15 s of notices, then 10 s for Start

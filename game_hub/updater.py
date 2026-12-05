@@ -345,7 +345,9 @@ def _restart_after_exit(root: Path, data_dir: Path):
     client = str(root / 'client.cmd').replace("'", "''")
     command = (f"Wait-Process -Id {pid} -Timeout 180 -ErrorAction SilentlyContinue; "
                f"Start-Process -FilePath '{client}' -WindowStyle Hidden")
+    from .external_process import windows_powershell_env
     subprocess.Popen(['powershell.exe', '-NoProfile', '-WindowStyle', 'Hidden', '-Command', command],
+                     env=windows_powershell_env(),
                      stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL,
                      creationflags=subprocess.CREATE_NO_WINDOW | subprocess.DETACHED_PROCESS
                      | subprocess.CREATE_NEW_PROCESS_GROUP)

@@ -16,8 +16,11 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from game_hub.version import VERSION  # noqa: E402
 
+# PowerShell 7 started from its own console passes PSModulePath on; Windows PowerShell then cannot load its own
+# modules (Get-FileHash "not recognized": CI on 2026-12-05, or a user starting the file from a PowerShell 7 terminal).
 STUB = '''@echo off\r
 set "FEIYING_UPDATE_SELF=%~f0"\r
+set "PSModulePath="\r
 powershell -NoProfile -ExecutionPolicy Bypass -Command "$s=[IO.File]::OpenRead($env:FEIYING_UPDATE_SELF);$b=New-Object byte[] {end:08d};[void]$s.Read($b,0,{end:08d});$s.Close();Invoke-Expression ([Text.Encoding]::UTF8.GetString($b,{start:08d},{length:08d}))"\r
 exit /b %errorlevel%\r
 '''

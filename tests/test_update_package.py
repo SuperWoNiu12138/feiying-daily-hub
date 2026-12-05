@@ -240,5 +240,6 @@ def test_lite_package_refuses_an_install_that_differs_from_its_base(lite, tmp_pa
     root = lite_install(tmp_path, files)
     result = run_package(package, root)
     assert result.returncode == 1
-    assert '完整更新包' in result.stdout.decode('mbcs', 'replace')
+    # The console code page decides the encoding: the system ANSI page, or UTF-8 under PowerShell 7 (CI).
+    assert any('完整更新包' in result.stdout.decode(codec, 'replace') for codec in ('utf-8', 'mbcs'))
     assert_untouched(root)

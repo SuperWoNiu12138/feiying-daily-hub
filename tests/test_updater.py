@@ -254,3 +254,14 @@ def test_a_fast_source_is_kept_and_a_preferred_source_goes_first(key, monkeypatc
     seen.clear()
     assert 'ghfast' in updater.download(tmp_path, client, prefer='ghfast 镜像')['message']
     assert seen[0] == 'ghfast.top'
+
+
+def test_windows_powershell_never_inherits_powershell_7_module_paths(tmp_path, monkeypatch):
+    # 2026-12-05: started from PowerShell 7, Windows PowerShell could not load its own modules (Get-FileHash).
+    from game_hub import updater
+    monkeypatch.setenv('PSModulePath', r'C:\Program Files\PowerShell\7\Modules')
+    started = []
+    monkeypatch.setattr(updater.subprocess, 'Popen', lambda command, **kwargs: started.append(kwargs))
+    updater._restart_after_exit(tmp_path, tmp_path)
+    env = started[0]['env']
+    assert env and not any(key.upper() == 'PSMODULEPATH' for key in env) and 'PATH' in {k.upper() for k in env}

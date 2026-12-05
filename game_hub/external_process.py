@@ -30,6 +30,13 @@ def foreign_dll_directory():
             kernel.SetDllDirectoryW(previous.value or None)
 
 
+def windows_powershell_env():
+    """This process's environment without PSModulePath: one inherited from PowerShell 7 (a client started from its
+    console) keeps Windows PowerShell from loading its own modules."""
+    import os
+    return {key: value for key, value in os.environ.items() if key.upper() != 'PSMODULEPATH'}
+
+
 def popen(command, **kwargs):
     with foreign_dll_directory():
         return subprocess.Popen(command, **kwargs)
