@@ -1,0 +1,9 @@
+{
+  "date": "2026-10-18",
+  "game_version": "4.6.0",
+  "crop_xyxy": [1378, 966, 1425, 1001],
+  "source_resolution": [1920, 1080],
+  "40": "data/native-runs/557cd0bc2ce94af8a3efdeb067fc5c54/attention.png",
+  "120": "data/native-runs/ecf86777a4c545798c0929c18b3cfff5/attention.png",
+  "note": "Only the numeric footer crops are retained; no account identifiers. Pixel geometry determines OCR bounds; strict confidence and independent stage-cost multiplication are still required."
+}

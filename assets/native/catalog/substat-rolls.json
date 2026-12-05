@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "imported_at": "2026-10-26",
+  "notice": "Level-0 drop substat values. A reading outside these values is an OCR misread and must protect the item, never decide it.",
+  "starrail": {
+    "rarity": 5,
+    "level": 0,
+    "rule": "one roll per substat: base + step*k, k in 0..step_num; game display truncates (flat to integer, percent to 0.1)",
+    "source": {
+      "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/index_new/cn/relic_sub_affixes.json",
+      "sha256": "798632175d21c91a67de30121b2825d90a0954a1354fa2cd908c01d9667f43fc",
+      "license": "AGPL-3.0 (StarRailRes-AGPL-3.0.txt)"
+    },
+    "substats": {
+      "生命值": {
+        "base": 33.87,
+        "step": 4.23376,
+        "step_num": 2,
+        "display": "floor_int"
+      },
+      "攻击力": {
+        "base": 16.935,
+        "step": 2.11688,
+        "step_num": 2,
+        "display": "floor_int"
+      },
+      "防御力": {
+        "base": 16.935,
+        "step": 2.11688,
+        "step_num": 2,
+        "display": "floor_int"
+      },
+      "生命值%": {
+        "base": 0.03456,
+        "step": 0.00432,
+        "step_num": 2,
+        "display": "floor_percent_1"
+      },
+      "攻击力%": {
+        "base": 0.03456,
+        "step": 0.00432,
+        "step_num": 2,
+        "display": "floor_percent_1"
+      },
+      "防御力%": {
+        "base": 0.0432,
+        "step": 0.0054,
+        "step_num": 2,
+        "display": "floor_percent_1"
+      },
+      "速度": {
+        "base": 2,
+        "step": 0.3,
+        "step_num": 2,
+        "display": "floor_int"
+      },
+      "暴击率": {
+        "base": 0.02592,
+        "step": 0.00324,
+        "step_num": 2,
+        "display": "floor_percent_1"
+      },
+      "暴击伤害": {
+        "base": 0.05184,
+        "step": 0.00648,
+        "step_num": 2,
+        "display": "floor_percent_1"
+      },
+      "效果命中": {
+        "base": 0.03456,
+        "step": 0.00432,
+        "step_num": 2,
+        "display": "floor_percent_1"
+      },
+      "效果抵抗": {
+        "base": 0.03456,
+        "step": 0.00432,
+        "step_num": 2,
+        "display": "floor_percent_1"
+      },
+      "击破特攻": {
+        "base": 0.05184,
+        "step": 0.00648,
+        "step_num": 2,
+        "display": "floor_percent_1"
+      }
+    }
+  },
+  "zzz": {
+    "rarity": "S",
+    "level": 0,
+    "rule": "one roll per substat at level 0; displayed exactly (percent values in %)",
+    "source": {
+      "url": "https://raw.githubusercontent.com/frzyc/genshin-optimizer/05c370688e1acb500e7eb92e1c737d48150ab595/libs/zzz/consts/src/disc.ts",
+      "sha256": "9a54442878ea4ea376ae5e3ddeab6959b425ca142b577f8361739b6f0412d05b",
+      "license": "MIT (genshin-optimizer-LICENSE.txt)",
+      "table": "subData.S"
+    },
+    "substats": {
+      "生命值": 112,
+      "攻击力": 19,
+      "防御力": 15,
+      "生命值%": 3,
+      "攻击力%": 3,
+      "防御力%": 4.8,
+      "穿透值": 9,
+      "暴击率": 2.4,
+      "暴击伤害": 4.8,
+      "异常精通": 9
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "game": "starrail",
+  "source_resolution": [1920, 1080],
+  "crop_xyxy": [1180, 840, 1910, 945],
+  "plus-hover": {"run": "diagnostics 2026-11-12T224637-starrail-cb687f12 (friend, v1.0.88)", "frame": "acct2-attention.png", "date": "2026-11-12",
+                 "shows": "凝滞虚影 挑战次数 2 of 8; plus hovered (pointer left on it by the previous click), minus idle"},
+  "minus-disabled": {"run": "062e9e25bf9d499eb65e127f9efa0d94", "frame": "navigation-3b9f9a5f0fedff56.png", "date": "2026-10-23",
+                     "shows": "拟造花萼 挑战次数 1 of 24; plus idle, minus disabled"},
+  "minus-hover": {"run": "9a0a2288e7de4ef9b140e6dcc21a366f", "frame": "batch-controls-restored.png", "date": "2026-10-18",
+                  "shows": "侵蚀隧洞 挑战次数 3 of 6; minus hovered, plus idle"},
+  "plus-disabled": {"run": "22872861b44943e19db637b033827c0b", "frame": "quick-refill-before.png", "date": "2026-11-12",
+                    "shows": "侵蚀隧洞 挑战次数 6 of 6; plus disabled, minus idle"},
+  "sliding": {"run": "062e9e25bf9d499eb65e127f9efa0d94", "frame": "navigation-starrail-2088b6fea95d-04-after.png", "date": "2026-10-23",
+              "shows": "拟造花萼 challenge page sliding in: whole panel dim and about 18 px right of its final place"},
+  "note": "Only the batch count row is retained (no UID, nickname or other account information). Paste back at (1180, 840) in a 1920x1080 frame."
+}

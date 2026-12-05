@@ -1,0 +1,128 @@
+{
+  "game": "zzz",
+  "imported_at": "2026-10-16",
+  "drinks": [
+    {
+      "value": "新艾利都特调",
+      "label": "新艾利都特调",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "汀曼特调",
+      "label": "汀曼特调",
+      "group": "常规饮品"
+    },
+    {
+      "value": "沙罗特调",
+      "label": "沙罗特调",
+      "group": "活动饮品"
+    },
+    {
+      "value": "沙罗特调（淡）",
+      "label": "沙罗特调（淡）",
+      "group": "活动饮品"
+    },
+    {
+      "value": "沙罗特调（浓）",
+      "label": "沙罗特调（浓）",
+      "group": "活动饮品"
+    },
+    {
+      "value": "参汤黑咖",
+      "label": "参汤黑咖",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "浓缩咖啡",
+      "label": "浓缩咖啡",
+      "group": "常规饮品"
+    },
+    {
+      "value": "薄荷黑咖",
+      "label": "薄荷黑咖",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "红茶拿提",
+      "label": "红茶拿提",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "红茶拿提（淡）",
+      "label": "红茶拿提（淡）",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "红茶拿提（浓）",
+      "label": "红茶拿提（浓）",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "麦草拿提",
+      "label": "麦草拿提",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "麦草拿提（淡）",
+      "label": "麦草拿提（淡）",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "麦草拿提（浓）",
+      "label": "麦草拿提（浓）",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "空泡摩咔",
+      "label": "空泡摩咔",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "空泡摩咔（淡）",
+      "label": "空泡摩咔（淡）",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "果泡拿提",
+      "label": "果泡拿提",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "果泡拿提（淡）",
+      "label": "果泡拿提（淡）",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "月壤摩咔",
+      "label": "月壤摩咔",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "月壤摩咔（淡）",
+      "label": "月壤摩咔（淡）",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "月壤摩咔（浓）",
+      "label": "月壤摩咔（浓）",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "胡椒拿提",
+      "label": "胡椒拿提",
+      "group": "其他目录饮品"
+    },
+    {
+      "value": "胡椒拿提（淡）",
+      "label": "胡椒拿提（淡）",
+      "group": "其他目录饮品"
+    }
+  ],
+  "source": {
+    "repository": "https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon",
+    "revision": "6c508b543dc0341b80f4d42f494553c726055e9c",
+    "path": "assets/game_data/coffee_data.yml",
+    "sha256": "3b8b2b76cbd237b720ab32f8a11aa8c0be74c88ad02f914ba2a6ffcb9041768e",
+    "license": "GPL-3.0"
+  }
+}

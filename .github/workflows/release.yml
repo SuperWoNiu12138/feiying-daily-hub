@@ -1,0 +1,87 @@
+name: release
+
+# Push a tag v<game_hub/version.py VERSION> to test, build, sign and publish a GitHub Release.
+# Manual runs build and keep the zip as a workflow artifact without publishing.
+on:
+  push:
+    tags: ['v*.*.*']
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: windows-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+
+      - name: Tag must match game_hub/version.py
+        if: github.ref_type == 'tag'
+        shell: pwsh
+        run: |
+          $version = python -c "import sys; sys.path.insert(0, '.'); from game_hub.version import VERSION; print(VERSION)"
+          if ("v$version" -ne "${{ github.ref_name }}") { throw "Tag ${{ github.ref_name }} does not match v$version" }
+
+      - name: Python environment
+        shell: pwsh
+        run: |
+          python -m venv .venv
+          .venv\Scripts\python.exe -m pip install --upgrade pip
+          .venv\Scripts\python.exe -m pip install -r requirements.lock
+          .venv\Scripts\python.exe -m pip install -e . --no-deps
+
+      - name: OCR model (pinned, sha256-verified)
+        run: .venv\Scripts\python.exe scripts\fetch-ocr-model.py
+
+      - name: Frontend build (the API tests serve frontend/dist)
+        working-directory: frontend
+        run: |
+          npm ci
+          npm run build
+
+      - name: Tests
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force .tmp | Out-Null
+          $env:TEMP = "$PWD\.tmp"; $env:TMP = $env:TEMP
+          .venv\Scripts\python.exe -m pytest --basetemp .tmp/pytest -q
+
+      - name: Build desktop client
+        shell: pwsh
+        run: scripts\build-desktop.ps1
+
+      - name: Package and sign
+        env:
+          FEIYING_SIGNING_KEY: ${{ secrets.FEIYING_SIGNING_KEY }}
+        shell: pwsh
+        run: |
+          $extra = @()
+          if ("${{ github.ref_type }}" -eq "tag") { $extra += '--require-signature' }
+          .venv\Scripts\python.exe scripts\package-release.py --out dist-release @extra
+          .venv\Scripts\python.exe scripts\release-notes.py > dist-release-notes.md
+
+      - name: Keep build as artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: FeiyingDailyHub
+          path: dist-release/*
+          retention-days: 14
+
+      - name: Publish GitHub Release
+        if: github.ref_type == 'tag'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: gh release create "${{ github.ref_name }}" (Get-ChildItem dist-release).FullName --title "绯英小助手 ${{ github.ref_name }}" --notes-file dist-release-notes.md

@@ -1,0 +1,52 @@
+[
+  {
+    "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/index_new/cn/properties.json",
+    "sha256": "0c89d2275665f124418a2d12fa0df787dbe7d11a391cec4ecb73c6cd49297af0",
+    "bytes": 15901
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/index_new/cn/relic_sets.json",
+    "sha256": "67a6e79c2da965410a7d3ed602f733ab16c3d0088ab56d003f2a3d031777f142",
+    "bytes": 27105
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/index_new/cn/relics.json",
+    "sha256": "ebfa41fe62a3665e0b6673941b7d58defa8c309a517b094c521cf8ef59926951",
+    "bytes": 217867
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/index_new/cn/relic_main_affixes.json",
+    "sha256": "34fdbb0976a7127476e950e366ef516dedab9ab961cb95a7b6f5cc5b5988300d",
+    "bytes": 20398
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/index_new/cn/relic_sub_affixes.json",
+    "sha256": "798632175d21c91a67de30121b2825d90a0954a1354fa2cd908c01d9667f43fc",
+    "bytes": 10208
+  },
+  {
+    "url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz/equipments.json",
+    "sha256": "5b4d54dc2e764141ef3b196d6f0b88973ffe6e79b8ba0c58fd9a0b5fbbc6ed82",
+    "bytes": 54241
+  },
+  {
+    "url": "https://raw.githubusercontent.com/EnkaNetwork/API-docs/20f2a252183db70a06bcd4efe80e3ec1e4a45492/store/zzz/locs.json",
+    "sha256": "5d34ca7771c0f16826e75d28a5b5ecc9917e13b7f304cd04ef1339022d0d7282",
+    "bytes": 334728
+  },
+  {
+    "url": "https://raw.githubusercontent.com/frzyc/genshin-optimizer/05c370688e1acb500e7eb92e1c737d48150ab595/libs/zzz/consts/src/disc.ts",
+    "sha256": "9a54442878ea4ea376ae5e3ddeab6959b425ca142b577f8361739b6f0412d05b",
+    "bytes": 6988
+  },
+  {
+    "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/LICENSE",
+    "sha256": "20b067f86de375aae6db0f283ab2e65de24d537733b89bd58432c101259d84cf",
+    "bytes": 34522
+  },
+  {
+    "url": "https://raw.githubusercontent.com/frzyc/genshin-optimizer/05c370688e1acb500e7eb92e1c737d48150ab595/LICENSE",
+    "sha256": "6c51d31f2009cda50d5112c2870e4a4d37696f2d5b29fa601b5ef186f4a5d11c",
+    "bytes": 1071
+  }
+]

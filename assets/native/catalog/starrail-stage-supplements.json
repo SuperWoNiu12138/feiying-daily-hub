@@ -1,0 +1,28 @@
+{
+  "stages": [
+    {
+      "name": "密伶之径",
+      "category": "侵蚀隧洞",
+      "region": "生研院",
+      "drops": "戏梦点星的伶人 贪噬禁果的异端",
+      "power": 40,
+      "verified_at": "2026-10-16",
+      "references": [
+        "用户提供的 2026-10-16 游戏截图：关卡名称、区域与单次消耗",
+        "https://wiki.biligame.com/sr/侵蚀隧洞_•_密伶之径"
+      ]
+    },
+    {
+      "value": "sr:b6bbc43206968948",
+      "name": "药使之径",
+      "category": "侵蚀隧洞",
+      "region": "丹鼎司",
+      "drops": "宝命长存的莳者 骇域漫游的信使",
+      "power": 40,
+      "verified_at": "2026-10-18",
+      "references": [
+        "游戏生存索引实机 OCR：药使之径 / 丹鼎司；修正上游误名，保留历史稳定 ID"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+ "source": "Four screenshots the user sent on 2026-11-13 (stage 欢愉之蕾·拟造花萼（赤）, cost 10), taken with their own capture tool at 2000 px wide (16:9), not session captures. Each was resized to 1920x1080 (INTER_AREA) and read with the repo OCR bundle assets/native through an image-only controller (full screen, threshold .8); the UID word was removed. regions: only_rec reads of the rects game_hub/native/sr_quick_farm.py computes. The .png files are the count row and cost bar cut at (440,530)-(1480,720) of the resized dialog frames.",
+ "frames": {
+  "dialog-1": "dialog, count 1",
+  "dialog-7": "dialog, count 7",
+  "running-3": "result window, 3/7 with 停止",
+  "done-7": "result window, 7/7 with 关闭 and 再来一次"
+ }
+}

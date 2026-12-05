@@ -1,0 +1,1661 @@
+{
+  "sr/phone_menu/右上角返回": {
+    "rect": [
+      1840,
+      25,
+      1895,
+      80
+    ],
+    "text": ""
+  },
+  "sr/phone_menu/更多按钮": {
+    "rect": [
+      1390,
+      50,
+      1810,
+      350
+    ],
+    "text": ""
+  },
+  "sr/phone_menu/开拓等级": {
+    "rect": [
+      1280,
+      230,
+      1380,
+      290
+    ],
+    "text": "开拓等级"
+  },
+  "sr/phone_menu/按键-返回登录": {
+    "rect": [
+      1834,
+      951,
+      1897,
+      1008
+    ],
+    "text": ""
+  },
+  "sr/phone_menu/委托-任务列表": {
+    "rect": [
+      320,
+      190,
+      1200,
+      280
+    ],
+    "text": ""
+  },
+  "sr/phone_menu/委托-领取奖励": {
+    "rect": [
+      1365,
+      865,
+      1620,
+      1020
+    ],
+    "text": "领取奖励"
+  },
+  "sr/phone_menu/委托-点击空白处关闭": {
+    "rect": [
+      845,
+      644,
+      1067,
+      958
+    ],
+    "text": "点击空白处关闭"
+  },
+  "sr/phone_menu/委托-委托派遣中": {
+    "rect": [
+      1190,
+      860,
+      1380,
+      1020
+    ],
+    "text": "委托派遣中"
+  },
+  "sr/phone_menu/无名勋礼-开启无名勋礼": {
+    "rect": [
+      1437,
+      763,
+      1600,
+      800
+    ],
+    "text": "开启无名勋礼"
+  },
+  "sr/phone_menu/无名勋礼-奖励-一键领取": {
+    "rect": [
+      1270,
+      890,
+      1530,
+      950
+    ],
+    "text": "一键领取"
+  },
+  "sr/phone_menu/无名勋礼-奖励-取消": {
+    "rect": [
+      620,
+      970,
+      790,
+      1010
+    ],
+    "text": "取消"
+  },
+  "sr/phone_menu/无名勋礼-任务-一键领取": {
+    "rect": [
+      1520,
+      890,
+      1810,
+      950
+    ],
+    "text": "一键领取"
+  },
+  "sr/phone_menu/无名勋礼-点击空白处关闭": {
+    "rect": [
+      864,
+      929,
+      1063,
+      962
+    ],
+    "text": "点击空白处关闭"
+  },
+  "sr/phone_menu/按键-返回登录确认": {
+    "rect": [
+      1004,
+      645,
+      1324,
+      705
+    ],
+    "text": "确认"
+  },
+  "sr/phone_menu/邮件-全部领取": {
+    "rect": [
+      390,
+      960,
+      520,
+      1000
+    ],
+    "text": "全部领取"
+  },
+  "sr/guide/TAB-行动摘要": {
+    "rect": [
+      300,
+      158,
+      1022,
+      262
+    ],
+    "text": "",
+    "template": "sr_guide_operation_briefing"
+  },
+  "sr/guide/TAB-每日实训": {
+    "rect": [
+      300,
+      158,
+      1022,
+      262
+    ],
+    "text": "",
+    "template": "sr_guide_daily_training"
+  },
+  "sr/guide/TAB-生存索引": {
+    "rect": [
+      300,
+      158,
+      1022,
+      262
+    ],
+    "text": "",
+    "template": "sr_guide_survival_index"
+  },
+  "sr/guide/TAB-旷宇纷争": {
+    "rect": [
+      300,
+      158,
+      1022,
+      262
+    ],
+    "text": "",
+    "template": "sr_guide_simulated_universe"
+  },
+  "sr/guide/TAB-逐光捡金": {
+    "rect": [
+      300,
+      158,
+      1022,
+      262
+    ],
+    "text": "",
+    "template": "sr_guide_treasures_lightward"
+  },
+  "sr/guide/TAB-开拓历程": {
+    "rect": [
+      300,
+      158,
+      1022,
+      262
+    ],
+    "text": "",
+    "template": "sr_guide_strategic_training"
+  },
+  "sr/guide/分类列表": {
+    "rect": [
+      282,
+      290,
+      670,
+      884
+    ],
+    "text": ""
+  },
+  "sr/guide/副本列表": {
+    "rect": [
+      692,
+      290,
+      1662,
+      886
+    ],
+    "text": ""
+  },
+  "sr/guide/生存索引-体力": {
+    "rect": [
+      1470,
+      40,
+      1515,
+      90
+    ],
+    "text": ""
+  },
+  "sr/guide/生存索引-沉浸器数量": {
+    "rect": [
+      1672,
+      40,
+      1695,
+      90
+    ],
+    "text": ""
+  },
+  "sr/guide/等待加载-拟造花萼（金）": {
+    "rect": [
+      98,
+      42,
+      212,
+      90
+    ],
+    "text": "拟造花萼"
+  },
+  "sr/guide/等待加载-拟造花萼（赤）": {
+    "rect": [
+      98,
+      42,
+      212,
+      90
+    ],
+    "text": "拟造花萼"
+  },
+  "sr/guide/等待加载-饰品提取": {
+    "rect": [
+      102,
+      40,
+      262,
+      70
+    ],
+    "text": "位面饰品提取"
+  },
+  "sr/guide/等待加载-凝滞虚影": {
+    "rect": [
+      98,
+      42,
+      212,
+      90
+    ],
+    "text": "凝滞虚影"
+  },
+  "sr/guide/等待加载-侵蚀隧洞": {
+    "rect": [
+      98,
+      42,
+      212,
+      90
+    ],
+    "text": "侵蚀隧洞"
+  },
+  "sr/guide/等待加载-历战余响": {
+    "rect": [
+      98,
+      42,
+      212,
+      90
+    ],
+    "text": "历战余响"
+  },
+  "sr/guide/等待加载-模拟宇宙": {
+    "rect": [
+      98,
+      42,
+      212,
+      90
+    ],
+    "text": "模拟宇宙"
+  },
+  "sr/guide/等待加载-培养目标": {
+    "rect": [
+      98,
+      42,
+      212,
+      90
+    ],
+    "text": ""
+  },
+  "sr/guide/生存索引-完整体力": {
+    "rect": [
+      1472,
+      50,
+      1578,
+      80
+    ],
+    "text": ""
+  },
+  "sr/guide/生存索引-完整沉浸器数量": {
+    "rect": [
+      1674,
+      52,
+      1738,
+      74
+    ],
+    "text": ""
+  },
+  "sr/challenge_mission/次数加-饰品提取": {
+    "rect": [
+      1800,
+      860,
+      1900,
+      940
+    ],
+    "text": "",
+    "template": "sr_challenge_mission_battle_times_plus"
+  },
+  "sr/challenge_mission/次数减-饰品提取": {
+    "rect": [
+      1400,
+      860,
+      1550,
+      940
+    ],
+    "text": "",
+    "template": "sr_challenge_mission_battle_times_minus"
+  },
+  "sr/challenge_mission/预计消耗体力-其他": {
+    "rect": [
+      1214,
+      958,
+      1500,
+      1014
+    ],
+    "text": ""
+  },
+  "sr/challenge_mission/次数加-其他": {
+    "rect": [
+      1800,
+      830,
+      1900,
+      910
+    ],
+    "text": "",
+    "template": "sr_challenge_mission_battle_times_plus"
+  },
+  "sr/challenge_mission/次数减-其他": {
+    "rect": [
+      1190,
+      830,
+      1300,
+      910
+    ],
+    "text": "",
+    "template": "sr_challenge_mission_battle_times_minus"
+  },
+  "sr/quick_farm/次数减": {
+    "rect": [
+      489,
+      580,
+      527,
+      598
+    ],
+    "text": ""
+  },
+  "sr/quick_farm/次数加": {
+    "rect": [
+      1320,
+      580,
+      1358,
+      598
+    ],
+    "text": ""
+  },
+  "sr/challenge_mission/队伍标题": {
+    "rect": [
+      99,
+      30,
+      214,
+      68
+    ],
+    "text": "队伍"
+  },
+  "sr/challenge_mission/支援按钮": {
+    "rect": [
+      1020,
+      957,
+      1111,
+      1010
+    ],
+    "text": "支援"
+  },
+  "sr/challenge_mission/支援角色列表": {
+    "rect": [
+      30,
+      150,
+      169,
+      975
+    ],
+    "text": ""
+  },
+  "sr/challenge_mission/支援入队按钮": {
+    "rect": [
+      1560,
+      970,
+      1840,
+      1010
+    ],
+    "text": "确认"
+  },
+  "sr/challenge_mission/支援角色替换图标": {
+    "rect": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "text": "",
+    "template": "sr_challenge_mission_duplicate_character_replaced"
+  },
+  "sr/challenge_mission/支援入队踢4号位角色": {
+    "rect": [
+      1711,
+      576,
+      1713,
+      578
+    ],
+    "text": ""
+  },
+  "sr/challenge_mission/挑战按钮": {
+    "rect": [
+      1370,
+      958,
+      1858,
+      1014
+    ],
+    "text": "挑战"
+  },
+  "sr/challenge_mission/开拓力弹框-标题": {
+    "rect": [
+      860,
+      320,
+      1060,
+      380
+    ],
+    "text": "开拓力补充"
+  },
+  "sr/challenge_mission/开拓力弹框-取消": {
+    "rect": [
+      590,
+      707,
+      905,
+      759
+    ],
+    "text": "取消"
+  },
+  "sr/challenge_mission/阵亡弹框-标题": {
+    "rect": [
+      910,
+      400,
+      1020,
+      440
+    ],
+    "text": "提示"
+  },
+  "sr/challenge_mission/阵亡弹框-确认": {
+    "rect": [
+      1000,
+      650,
+      1300,
+      700
+    ],
+    "text": "确认"
+  },
+  "sr/challenge_mission/阵亡弹框-取消": {
+    "rect": [
+      600,
+      650,
+      900,
+      700
+    ],
+    "text": "取消"
+  },
+  "sr/challenge_mission/开始挑战按钮": {
+    "rect": [
+      1518,
+      962,
+      1822,
+      1006
+    ],
+    "text": "开始挑战"
+  },
+  "sr/challenge_mission/提示弹框-标题": {
+    "rect": [
+      910,
+      400,
+      1020,
+      440
+    ],
+    "text": "提示"
+  },
+  "sr/challenge_mission/提示弹框-次数用完": {
+    "rect": [
+      511,
+      500,
+      1410,
+      560
+    ],
+    "text": "本周内获取「历战余响」奖励的次数已耗尽，无法获得挑战奖励。是否继续挑战？"
+  },
+  "sr/challenge_mission/提示弹框-确认": {
+    "rect": [
+      1000,
+      650,
+      1300,
+      700
+    ],
+    "text": "确认"
+  },
+  "sr/challenge_mission/提示弹框-取消": {
+    "rect": [
+      600,
+      650,
+      900,
+      700
+    ],
+    "text": "取消"
+  },
+  "sr/battle/战斗失败": {
+    "rect": [
+      734,
+      138,
+      1190,
+      400
+    ],
+    "text": "战斗失败"
+  },
+  "sr/battle/挑战成功": {
+    "rect": [
+      734,
+      138,
+      1190,
+      400
+    ],
+    "text": "挑战成功"
+  },
+  "sr/battle/退出关卡按钮": {
+    "rect": [
+      544,
+      923,
+      880,
+      975
+    ],
+    "text": "退出关卡"
+  },
+  "sr/battle/再来一次按钮": {
+    "rect": [
+      1180,
+      930,
+      1400,
+      1000
+    ],
+    "text": "再来一次"
+  },
+  "zzz/normal_world/信息": {
+    "rect": [
+      1728,
+      918,
+      1826,
+      1016
+    ],
+    "text": "",
+    "template": "zzz_normal_world_message"
+  },
+  "zzz/normal_world/星期": {
+    "rect": [
+      201,
+      38,
+      270,
+      86
+    ],
+    "text": "星期"
+  },
+  "zzz/normal_world/菜单": {
+    "rect": [
+      100,
+      54,
+      162,
+      94
+    ],
+    "text": ""
+  },
+  "zzz/normal_world/地图": {
+    "rect": [
+      1696,
+      319,
+      1858,
+      415
+    ],
+    "text": "",
+    "template": "zzz_normal_world_map"
+  },
+  "zzz/normal_world/小地图": {
+    "rect": [
+      1534,
+      201,
+      1744,
+      411
+    ],
+    "text": ""
+  },
+  "zzz/normal_world/快捷手册": {
+    "rect": [
+      1440,
+      28,
+      1689,
+      118
+    ],
+    "text": "",
+    "template": "zzz_normal_world_compendium"
+  },
+  "zzz/normal_world/好感度标题": {
+    "rect": [
+      892,
+      798,
+      1042,
+      836
+    ],
+    "text": ""
+  },
+  "zzz/normal_world/好感度选项": {
+    "rect": [
+      1420,
+      552,
+      1918,
+      804
+    ],
+    "text": ""
+  },
+  "zzz/normal_world/对话框取消": {
+    "rect": [
+      726,
+      600,
+      918,
+      652
+    ],
+    "text": "取消"
+  },
+  "zzz/normal_world/对话框确认": {
+    "rect": [
+      1036,
+      593,
+      1212,
+      657
+    ],
+    "text": "确认"
+  },
+  "zzz/normal_world/任务追踪": {
+    "rect": [
+      10,
+      115,
+      350,
+      300
+    ],
+    "text": "按自己的步调度过这一天"
+  },
+  "zzz/normal_world_basic/按钮-信息": {
+    "rect": [
+      1728,
+      918,
+      1826,
+      1016
+    ],
+    "text": "",
+    "template": "zzz_normal_world_message"
+  },
+  "zzz/normal_world_basic/按钮-菜单": {
+    "rect": [
+      96,
+      34,
+      164,
+      108
+    ],
+    "text": ""
+  },
+  "zzz/normal_world_basic/快捷手册": {
+    "rect": [
+      1440,
+      29,
+      1679,
+      113
+    ],
+    "text": "",
+    "template": "zzz_normal_world_compendium",
+    "threshold": 0.8
+  },
+  "zzz/normal_world_basic/星期": {
+    "rect": [
+      201,
+      38,
+      270,
+      86
+    ],
+    "text": "星期"
+  },
+  "zzz/normal_world_basic/功能导览": {
+    "rect": [
+      1776,
+      28,
+      1869,
+      117
+    ],
+    "text": "",
+    "template": "zzz_normal_world_function_menu"
+  },
+  "zzz/normal_world_basic/预备编队": {
+    "rect": [
+      1225,
+      44,
+      1505,
+      102
+    ],
+    "text": "",
+    "template": "zzz_normal_world_preset_config"
+  },
+  "zzz/menu/返回": {
+    "rect": [
+      82,
+      13,
+      150,
+      90
+    ],
+    "text": "",
+    "template": "zzz_menu_back"
+  },
+  "zzz/menu/关闭": {
+    "rect": [
+      120,
+      80,
+      1800,
+      1000
+    ],
+    "text": "",
+    "template": "zzz_menu_btn_close"
+  },
+  "zzz/menu/邮件": {
+    "rect": [
+      934,
+      544,
+      990,
+      572
+    ],
+    "text": "邮件"
+  },
+  "zzz/menu/底部列表": {
+    "rect": [
+      200,
+      924,
+      1728,
+      1058
+    ],
+    "text": ""
+  },
+  "zzz/menu/更多登出确认": {
+    "rect": [
+      1036,
+      604,
+      1226,
+      652
+    ],
+    "text": "确认"
+  },
+  "zzz/menu/更多功能区域": {
+    "rect": [
+      474,
+      280,
+      1440,
+      904
+    ],
+    "text": ""
+  },
+  "zzz/menu/兑换码输入框": {
+    "rect": [
+      718,
+      536,
+      1198,
+      610
+    ],
+    "text": ""
+  },
+  "zzz/menu/兑换码兑换": {
+    "rect": [
+      878,
+      690,
+      1074,
+      738
+    ],
+    "text": "兑换"
+  },
+  "zzz/menu/按钮-返回": {
+    "rect": [
+      82,
+      13,
+      150,
+      90
+    ],
+    "text": "",
+    "template": "zzz_menu_back"
+  },
+  "zzz/menu/底部-仓库": {
+    "rect": [
+      200,
+      924,
+      1728,
+      1058
+    ],
+    "text": "仓库"
+  },
+  "zzz/menu/底部-邮件": {
+    "rect": [
+      200,
+      924,
+      1728,
+      1058
+    ],
+    "text": "邮件"
+  },
+  "zzz/menu/底部-更多": {
+    "rect": [
+      200,
+      924,
+      1728,
+      1058
+    ],
+    "text": "更多"
+  },
+  "zzz/menu/底部-绳网": {
+    "rect": [
+      200,
+      924,
+      1728,
+      1058
+    ],
+    "text": "绳网"
+  },
+  "zzz/menu/菜单-动态壁纸": {
+    "rect": [
+      80,
+      776,
+      182,
+      841
+    ],
+    "text": "",
+    "template": "zzz_menu_dynamic_wallpaper"
+  },
+  "zzz/menu_more/标题-更多功能": {
+    "rect": [
+      522,
+      210,
+      666,
+      266
+    ],
+    "text": "更多功能"
+  },
+  "zzz/menu_more/按钮-关闭": {
+    "rect": [
+      1302,
+      166,
+      1444,
+      282
+    ],
+    "text": "",
+    "template": "zzz_menu_btn_close"
+  },
+  "zzz/menu_more/按钮-预备编队": {
+    "rect": [
+      478,
+      282,
+      1442,
+      908
+    ],
+    "text": "预备编队"
+  },
+  "zzz/menu_more/按钮-兑换码": {
+    "rect": [
+      478,
+      282,
+      1442,
+      908
+    ],
+    "text": "兑换码"
+  },
+  "zzz/map/传送点名称": {
+    "rect": [
+      70,
+      1000,
+      1848,
+      1058
+    ],
+    "text": ""
+  },
+  "zzz/map/确认": {
+    "rect": [
+      1024,
+      600,
+      1232,
+      708
+    ],
+    "text": "确认"
+  },
+  "zzz/map/左上角返回": {
+    "rect": [
+      82,
+      13,
+      150,
+      90
+    ],
+    "text": "",
+    "template": "zzz_menu_back"
+  },
+  "zzz/map/主区域名称": {
+    "rect": [
+      0,
+      90,
+      1920,
+      930
+    ],
+    "text": ""
+  },
+  "zzz/news_stand/刮刮卡": {
+    "rect": [
+      94,
+      956,
+      172,
+      1050
+    ],
+    "text": "刮刮卡"
+  },
+  "zzz/news_stand/每日可刮取一次": {
+    "rect": [
+      704,
+      656,
+      1132,
+      692
+    ],
+    "text": "每日可刮取一次"
+  },
+  "zzz/news_stand/刮层-1": {
+    "rect": [
+      780,
+      522,
+      1134,
+      556
+    ],
+    "text": ""
+  },
+  "zzz/news_stand/刮层-2": {
+    "rect": [
+      782,
+      556,
+      1138,
+      588
+    ],
+    "text": ""
+  },
+  "zzz/news_stand/刮层-3": {
+    "rect": [
+      788,
+      590,
+      1134,
+      632
+    ],
+    "text": ""
+  },
+  "zzz/news_stand/叫醒他": {
+    "rect": [
+      1434,
+      638,
+      1620,
+      694
+    ],
+    "text": "叫醒他"
+  },
+  "zzz/news_stand/嗷呜被你叫醒了": {
+    "rect": [
+      780,
+      518,
+      1138,
+      586
+    ],
+    "text": "嗷呜被你叫醒了"
+  },
+  "zzz/news_stand/嗷呜对话": {
+    "rect": [
+      686,
+      830,
+      1272,
+      1024
+    ],
+    "text": "嗷呜睡得很香甜要不要惊动它呢"
+  },
+  "zzz/news_stand/嗷呜标题": {
+    "rect": [
+      890,
+      792,
+      1042,
+      828
+    ],
+    "text": "嗷呜"
+  },
+  "zzz/news_stand/叫醒嗷呜": {
+    "rect": [
+      1434,
+      638,
+      1620,
+      694
+    ],
+    "text": "叫醒嗷呜"
+  },
+  "zzz/news_stand/对话选项": {
+    "rect": [
+      1438,
+      560,
+      1862,
+      776
+    ],
+    "text": ""
+  },
+  "zzz/news_stand/按钮-同类型确认": {
+    "rect": [
+      882,
+      602,
+      1082,
+      654
+    ],
+    "text": "确认"
+  },
+  "zzz/coffee_shop/点单": {
+    "rect": [
+      1702,
+      880,
+      1914,
+      1020
+    ],
+    "text": "点单"
+  },
+  "zzz/coffee_shop/咖啡列表": {
+    "rect": [
+      132,
+      682,
+      1122,
+      1054
+    ],
+    "text": ""
+  },
+  "zzz/coffee_shop/对话框前往": {
+    "rect": [
+      728,
+      600,
+      928,
+      692
+    ],
+    "text": "前往"
+  },
+  "zzz/coffee_shop/对话框确认": {
+    "rect": [
+      1040,
+      600,
+      1228,
+      688
+    ],
+    "text": "确认"
+  },
+  "zzz/coffee_shop/点单后跳过": {
+    "rect": [
+      1684,
+      64,
+      1850,
+      200
+    ],
+    "text": "跳过"
+  },
+  "zzz/coffee_shop/电量确认": {
+    "rect": [
+      875,
+      640,
+      1200,
+      754
+    ],
+    "text": "确认"
+  },
+  "zzz/coffee_shop/不可贪杯确认": {
+    "rect": [
+      882,
+      606,
+      1084,
+      690
+    ],
+    "text": "确认"
+  },
+  "zzz/coffee_shop/右侧选项区域": {
+    "rect": [
+      1438,
+      536,
+      1914,
+      830
+    ],
+    "text": ""
+  },
+  "zzz/coffee_shop/对话框标题-汀曼大师": {
+    "rect": [
+      880,
+      800,
+      1040,
+      840
+    ],
+    "text": "汀曼大师"
+  },
+  "zzz/random_play/昨日账本": {
+    "rect": [
+      528,
+      224,
+      679,
+      273
+    ],
+    "text": "昨日账本"
+  },
+  "zzz/random_play/按钮-关闭": {
+    "rect": [
+      1250,
+      100,
+      1500,
+      350
+    ],
+    "text": "",
+    "template": "zzz_menu_btn_close"
+  },
+  "zzz/random_play/返回": {
+    "rect": [
+      54,
+      12,
+      162,
+      84
+    ],
+    "text": "",
+    "template": "zzz_menu_back"
+  },
+  "zzz/random_play/宣传员入口": {
+    "rect": [
+      800,
+      620,
+      1000,
+      892
+    ],
+    "text": ""
+  },
+  "zzz/random_play/录像带入口": {
+    "rect": [
+      1106,
+      618,
+      1270,
+      896
+    ],
+    "text": ""
+  },
+  "zzz/random_play/经营状况": {
+    "rect": [
+      1272,
+      14,
+      1552,
+      84
+    ],
+    "text": "经营状况"
+  },
+  "zzz/random_play/录像带主题-1": {
+    "rect": [
+      784,
+      136,
+      912,
+      224
+    ],
+    "text": ""
+  },
+  "zzz/random_play/录像带主题-2": {
+    "rect": [
+      914,
+      136,
+      1030,
+      224
+    ],
+    "text": ""
+  },
+  "zzz/random_play/录像带主题-3": {
+    "rect": [
+      1030,
+      136,
+      1156,
+      224
+    ],
+    "text": ""
+  },
+  "zzz/random_play/宣传员-1": {
+    "rect": [
+      532,
+      144,
+      720,
+      422
+    ],
+    "text": ""
+  },
+  "zzz/random_play/宣传员-2": {
+    "rect": [
+      744,
+      144,
+      924,
+      420
+    ],
+    "text": ""
+  },
+  "zzz/random_play/确认": {
+    "rect": [
+      1590,
+      1004,
+      1816,
+      1054
+    ],
+    "text": "确认"
+  },
+  "zzz/random_play/上架筛选": {
+    "rect": [
+      1588,
+      28,
+      1816,
+      78
+    ],
+    "text": "上架筛选"
+  },
+  "zzz/random_play/主题筛选": {
+    "rect": [
+      1124,
+      104,
+      1824,
+      428
+    ],
+    "text": ""
+  },
+  "zzz/random_play/上架": {
+    "rect": [
+      1628,
+      1004,
+      1816,
+      1052
+    ],
+    "text": "上架"
+  },
+  "zzz/random_play/下架": {
+    "rect": [
+      1628,
+      1004,
+      1816,
+      1052
+    ],
+    "text": "下架"
+  },
+  "zzz/random_play/选择宣传员": {
+    "rect": [
+      104,
+      1006,
+      420,
+      1050
+    ],
+    "text": "选择宣传员"
+  },
+  "zzz/random_play/换下": {
+    "rect": [
+      1628,
+      1004,
+      1816,
+      1052
+    ],
+    "text": "换下"
+  },
+  "zzz/random_play/开始营业": {
+    "rect": [
+      1536,
+      950,
+      1792,
+      998
+    ],
+    "text": "开始营业"
+  },
+  "zzz/random_play/开始营业-确认": {
+    "rect": [
+      1032,
+      600,
+      1232,
+      656
+    ],
+    "text": "确认"
+  },
+  "zzz/random_play/营业后确认": {
+    "rect": [
+      800,
+      600,
+      1050,
+      656
+    ],
+    "text": "确认"
+  },
+  "zzz/random_play/正在营业": {
+    "rect": [
+      1536,
+      950,
+      1792,
+      998
+    ],
+    "text": "正在营业"
+  },
+  "zzz/random_play/推荐上架": {
+    "rect": [
+      1320,
+      1002,
+      1516,
+      1052
+    ],
+    "text": "推荐上架"
+  },
+  "zzz/random_play/宣传员列表": {
+    "rect": [
+      530,
+      140,
+      1770,
+      972
+    ],
+    "text": ""
+  },
+  "zzz/random_play/右侧选项区域": {
+    "rect": [
+      1438,
+      536,
+      1914,
+      830
+    ],
+    "text": ""
+  },
+  "zzz/random_play/对话框标题": {
+    "rect": [
+      880,
+      800,
+      1040,
+      840
+    ],
+    "text": ""
+  },
+  "zzz/email/全部领取": {
+    "rect": [
+      122,
+      982,
+      306,
+      1074
+    ],
+    "text": "全部领取"
+  },
+  "zzz/email/确认": {
+    "rect": [
+      882,
+      708,
+      1084,
+      758
+    ],
+    "text": "确认"
+  },
+  "zzz/email/标题-邮件": {
+    "rect": [
+      160,
+      18,
+      262,
+      84
+    ],
+    "text": "邮件"
+  },
+  "zzz/email/按钮-返回": {
+    "rect": [
+      82,
+      13,
+      150,
+      90
+    ],
+    "text": "",
+    "template": "zzz_menu_back"
+  },
+  "zzz/city_fund/成长任务": {
+    "rect": [
+      1436,
+      26,
+      1588,
+      76
+    ],
+    "text": "成长任务"
+  },
+  "zzz/city_fund/等级回馈": {
+    "rect": [
+      1218,
+      20,
+      1362,
+      88
+    ],
+    "text": "等级回馈"
+  },
+  "zzz/city_fund/等级-全部领取": {
+    "rect": [
+      1240,
+      982,
+      1496,
+      1076
+    ],
+    "text": "全部领取"
+  },
+  "zzz/city_fund/任务-全部领取": {
+    "rect": [
+      1592,
+      982,
+      1848,
+      1056
+    ],
+    "text": "全部领取"
+  },
+  "zzz/city_fund/开启丽都城募": {
+    "rect": [
+      1402,
+      936,
+      1848,
+      1056
+    ],
+    "text": "开启丽都城募"
+  },
+  "zzz/city_fund/按钮-确认": {
+    "rect": [
+      874,
+      600,
+      1074,
+      860
+    ],
+    "text": "确认"
+  },
+  "zzz/compendium/TAB列表": {
+    "rect": [
+      708,
+      140,
+      1636,
+      220
+    ],
+    "text": ""
+  },
+  "zzz/compendium/分类列表": {
+    "rect": [
+      164,
+      287,
+      429,
+      870
+    ],
+    "text": ""
+  },
+  "zzz/compendium/副本列表": {
+    "rect": [
+      498,
+      308,
+      848,
+      884
+    ],
+    "text": ""
+  },
+  "zzz/compendium/传送确认": {
+    "rect": [
+      1030,
+      602,
+      1230,
+      650
+    ],
+    "text": "确认"
+  },
+  "zzz/compendium/活跃度奖励-4": {
+    "rect": [
+      1532,
+      250,
+      1602,
+      350
+    ],
+    "text": "",
+    "template": "zzz_compendium_completed"
+  },
+  "zzz/compendium/活跃度奖励-确认": {
+    "rect": [
+      882,
+      704,
+      1086,
+      754
+    ],
+    "text": "确认"
+  },
+  "zzz/compendium/活跃度奖励-奖励预览": {
+    "rect": [
+      429,
+      195,
+      655,
+      303
+    ],
+    "text": "奖励预览"
+  },
+  "zzz/compendium/今日最大活跃度": {
+    "rect": [
+      417,
+      250,
+      646,
+      320
+    ],
+    "text": "今日最大活跃度"
+  },
+  "zzz/compendium/按钮-退出": {
+    "rect": [
+      1721,
+      229,
+      1799,
+      307
+    ],
+    "text": ""
+  },
+  "zzz/compendium/前往列表": {
+    "rect": [
+      1312,
+      334,
+      1646,
+      890
+    ],
+    "text": ""
+  },
+  "zzz/compendium/目标列表-训练": {
+    "rect": [
+      1254,
+      376,
+      1312,
+      894
+    ],
+    "text": ""
+  },
+  "zzz/compendium/目标列表-训练-恶名狩猎": {
+    "rect": [
+      1254,
+      552,
+      1312,
+      894
+    ],
+    "text": ""
+  },
+  "zzz/compendium/每日怪物卡双倍掉落次数": {
+    "rect": [
+      1000,
+      346,
+      1400,
+      386
+    ],
+    "text": "每日怪物卡双倍掉落次数"
+  },
+  "zzz/compendium/怪物卡双倍剩余次数": {
+    "rect": [
+      1270,
+      346,
+      1380,
+      386
+    ],
+    "text": ""
+  },
+  "zzz/compendium/资源栏": {
+    "rect": [
+      1220,
+      35,
+      1770,
+      110
+    ],
+    "text": ""
+  },
+  "zzz/compendium/以太电池": {
+    "rect": [
+      1220,
+      35,
+      1770,
+      110
+    ],
+    "text": "",
+    "template": "zzz_compendium_battery"
+  },
+  "zzz/compendium_errands/TAB-训练": {
+    "rect": [
+      708,
+      140,
+      1636,
+      220
+    ],
+    "text": "训练"
+  },
+  "zzz/compendium_errands/TAB-目标": {
+    "rect": [
+      708,
+      140,
+      1636,
+      220
+    ],
+    "text": "目标"
+  },
+  "zzz/compendium_errands/TAB-日常": {
+    "rect": [
+      708,
+      140,
+      1636,
+      220
+    ],
+    "text": "日常"
+  },
+  "zzz/compendium_errands/TAB-作战": {
+    "rect": [
+      708,
+      140,
+      1636,
+      220
+    ],
+    "text": "作战"
+  },
+  "zzz/compendium_errands/TAB-战术": {
+    "rect": [
+      708,
+      140,
+      1636,
+      220
+    ],
+    "text": "战术"
+  },
+  "zzz/compendium_errands/按钮-关闭": {
+    "rect": [
+      1721,
+      229,
+      1799,
+      307
+    ],
+    "text": ""
+  }
+}

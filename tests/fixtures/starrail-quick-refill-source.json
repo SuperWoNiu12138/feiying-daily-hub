@@ -1,0 +1,11 @@
+{
+  "game": "starrail",
+  "game_version": "4.6.0",
+  "date": "2026-10-18",
+  "source_run": "557cd0bc2ce94af8a3efdeb067fc5c54",
+  "source_resolution": [1920, 1080],
+  "crop_xyxy": [1816, 805, 1876, 831],
+  "on": "quick-refill-before.png",
+  "off": "quick-refill-disabled.png",
+  "note": "Only the setting toggle is retained; no UID or account information. Off was read back in the same saved-profile navigation run before any challenge."
+}

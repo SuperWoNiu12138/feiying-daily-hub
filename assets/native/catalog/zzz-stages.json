@@ -1,0 +1,949 @@
+{
+  "schema": 1,
+  "game": "zzz",
+  "version": "3.4",
+  "notice": "目录收录正式版 3.4 的 25 个常规材料本、16 个驱动盘本（「扈从与私兵」 名称取自官方更新公告，未经实机核对）；不含专业挑战室、周常和高难。驱动盘消耗仍待实机读回。",
+  "stages": [
+    {
+      "value": "zzz:material:e6969b5442aee73a",
+      "name": "调查专项",
+      "category": "基础材料",
+      "region": "实战模拟室",
+      "drops": "资深调查员记录",
+      "drop_items": [
+        {
+          "id": "300003",
+          "name": "资深调查员记录"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "基础材料"
+      }
+    },
+    {
+      "value": "zzz:material:02135ca0b38447da",
+      "name": "音擎专项",
+      "category": "基础材料",
+      "region": "实战模拟室",
+      "drops": "音擎能源模块",
+      "drop_items": [
+        {
+          "id": "301003",
+          "name": "音擎能源模块"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "基础材料"
+      }
+    },
+    {
+      "value": "zzz:material:3021a9d005f7ad9d",
+      "name": "赏金专项",
+      "category": "基础材料",
+      "region": "实战模拟室",
+      "drops": "丁尼",
+      "drop_items": [
+        {
+          "id": "10",
+          "name": "丁尼"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "基础材料"
+      }
+    },
+    {
+      "value": "zzz:material:4a3152640fbad360",
+      "name": "镀剂专项",
+      "category": "基础材料",
+      "region": "实战模拟室",
+      "drops": "以太镀剂",
+      "drop_items": [
+        {
+          "id": "302003",
+          "name": "以太镀剂"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "基础材料"
+      }
+    },
+    {
+      "value": "zzz:material:cf577c0c8f3dbe41",
+      "name": "锋御演练",
+      "category": "代理人晋升",
+      "region": "实战模拟室",
+      "drops": "高阶锋御认证章",
+      "drop_items": [
+        {
+          "id": "100227",
+          "name": "高阶锋御认证章"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人晋升"
+      }
+    },
+    {
+      "value": "zzz:material:e0fe26f5035515b7",
+      "name": "命破演练",
+      "category": "代理人晋升",
+      "region": "实战模拟室",
+      "drops": "高阶命破认证章",
+      "drop_items": [
+        {
+          "id": "100226",
+          "name": "高阶命破认证章"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人晋升"
+      }
+    },
+    {
+      "value": "zzz:material:1071c084cb6b9d59",
+      "name": "强攻演练",
+      "category": "代理人晋升",
+      "region": "实战模拟室",
+      "drops": "高阶强攻认证章",
+      "drop_items": [
+        {
+          "id": "100221",
+          "name": "高阶强攻认证章"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人晋升"
+      }
+    },
+    {
+      "value": "zzz:material:cca6a3f392d64a2e",
+      "name": "击破演练",
+      "category": "代理人晋升",
+      "region": "实战模拟室",
+      "drops": "高阶击破认证章",
+      "drop_items": [
+        {
+          "id": "100222",
+          "name": "高阶击破认证章"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人晋升"
+      }
+    },
+    {
+      "value": "zzz:material:c7044abb361502c7",
+      "name": "异常演练",
+      "category": "代理人晋升",
+      "region": "实战模拟室",
+      "drops": "高阶异常认证章",
+      "drop_items": [
+        {
+          "id": "100223",
+          "name": "高阶异常认证章"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人晋升"
+      }
+    },
+    {
+      "value": "zzz:material:d4af3a23a89991c7",
+      "name": "支援演练",
+      "category": "代理人晋升",
+      "region": "实战模拟室",
+      "drops": "高阶支援认证章",
+      "drop_items": [
+        {
+          "id": "100224",
+          "name": "高阶支援认证章"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人晋升"
+      }
+    },
+    {
+      "value": "zzz:material:d3468b4fcd561512",
+      "name": "防护演练",
+      "category": "代理人晋升",
+      "region": "实战模拟室",
+      "drops": "高阶防护认证章",
+      "drop_items": [
+        {
+          "id": "100225",
+          "name": "高阶防护认证章"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人晋升"
+      }
+    },
+    {
+      "value": "zzz:material:7e459f1994679033",
+      "name": "锋御耦合试验",
+      "category": "音擎改装",
+      "region": "实战模拟室",
+      "drops": "特化型锋御组件",
+      "drop_items": [
+        {
+          "id": "101036",
+          "name": "特化型锋御组件"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "音擎改装"
+      }
+    },
+    {
+      "value": "zzz:material:138be8261e33f466",
+      "name": "命破共鸣试验",
+      "category": "音擎改装",
+      "region": "实战模拟室",
+      "drops": "特化型命破组件",
+      "drop_items": [
+        {
+          "id": "101035",
+          "name": "特化型命破组件"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "音擎改装"
+      }
+    },
+    {
+      "value": "zzz:material:8ec31ea3b1259087",
+      "name": "强攻极片试验",
+      "category": "音擎改装",
+      "region": "实战模拟室",
+      "drops": "特化型强攻组件",
+      "drop_items": [
+        {
+          "id": "101030",
+          "name": "特化型强攻组件"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "音擎改装"
+      }
+    },
+    {
+      "value": "zzz:material:3dca48532069b29b",
+      "name": "击破振膜试验",
+      "category": "音擎改装",
+      "region": "实战模拟室",
+      "drops": "特化型击破组件",
+      "drop_items": [
+        {
+          "id": "101031",
+          "name": "特化型击破组件"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "音擎改装"
+      }
+    },
+    {
+      "value": "zzz:material:b2656f3421d33c26",
+      "name": "异常磁体试验",
+      "category": "音擎改装",
+      "region": "实战模拟室",
+      "drops": "特化型异常组件",
+      "drop_items": [
+        {
+          "id": "101032",
+          "name": "特化型异常组件"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "音擎改装"
+      }
+    },
+    {
+      "value": "zzz:material:55e25c918bba4470",
+      "name": "支援分频试验",
+      "category": "音擎改装",
+      "region": "实战模拟室",
+      "drops": "特化型支援组件",
+      "drop_items": [
+        {
+          "id": "101033",
+          "name": "特化型支援组件"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "音擎改装"
+      }
+    },
+    {
+      "value": "zzz:material:cbc597d20aae4c70",
+      "name": "防护音圈试验",
+      "category": "音擎改装",
+      "region": "实战模拟室",
+      "drops": "特化型防护组件",
+      "drop_items": [
+        {
+          "id": "101034",
+          "name": "特化型防护组件"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "音擎改装"
+      }
+    },
+    {
+      "value": "zzz:material:055708805ef1414c",
+      "name": "刚性测试",
+      "category": "技能材料",
+      "region": "实战模拟室",
+      "drops": "特化物理芯片",
+      "drop_items": [
+        {
+          "id": "100130",
+          "name": "特化物理芯片"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人技能|技能材料"
+      }
+    },
+    {
+      "value": "zzz:skill:heating-test",
+      "name": "升温测试",
+      "category": "技能材料",
+      "region": "实战模拟室",
+      "drops": "特化引燃芯片",
+      "drop_items": [
+        {
+          "id": "100131",
+          "name": "特化引燃芯片"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": true,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人技能|技能材料"
+      }
+    },
+    {
+      "value": "zzz:material:ee6a40b9563b7d4e",
+      "name": "冰结测试",
+      "category": "技能材料",
+      "region": "实战模拟室",
+      "drops": "特化冰结芯片",
+      "drop_items": [
+        {
+          "id": "100132",
+          "name": "特化冰结芯片"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人技能|技能材料"
+      }
+    },
+    {
+      "value": "zzz:material:8d75ae5c1ecbe5d9",
+      "name": "电流测试",
+      "category": "技能材料",
+      "region": "实战模拟室",
+      "drops": "特化电击芯片",
+      "drop_items": [
+        {
+          "id": "100133",
+          "name": "特化电击芯片"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人技能|技能材料"
+      }
+    },
+    {
+      "value": "zzz:material:a6944cc3618f030d",
+      "name": "风切测试",
+      "category": "技能材料",
+      "region": "实战模拟室",
+      "drops": "特化风蚀芯片",
+      "drop_items": [
+        {
+          "id": "100136",
+          "name": "特化风蚀芯片"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人技能|技能材料"
+      }
+    },
+    {
+      "value": "zzz:material:6340817fc13b95b2",
+      "name": "共鸣测试",
+      "category": "技能材料",
+      "region": "实战模拟室",
+      "drops": "特化以太芯片",
+      "drop_items": [
+        {
+          "id": "100135",
+          "name": "特化以太芯片"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人技能|技能材料"
+      }
+    },
+    {
+      "value": "zzz:material:f8355f75cbe0baf3",
+      "name": "琢光测试",
+      "category": "技能材料",
+      "region": "实战模拟室",
+      "drops": "特化流明芯片",
+      "drop_items": [
+        {
+          "id": "100137",
+          "name": "特化流明芯片"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "实战模拟室",
+        "card": "代理人技能|技能材料"
+      }
+    },
+    {
+      "value": "zzz:disc:a4726a681eb85c42",
+      "name": "怪兽与怪客",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "摇摆爵士 混沌重金属",
+      "drop_sets": [
+        {
+          "id": "31600",
+          "name": "摇摆爵士"
+        },
+        {
+          "id": "32300",
+          "name": "混沌重金属"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "怪兽与怪客"
+      }
+    },
+    {
+      "value": "zzz:disc:01e42dd3e9eb3d7d",
+      "name": "恶拳与凶枪",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "激素朋克 獠牙重金属",
+      "drop_sets": [
+        {
+          "id": "31400",
+          "name": "激素朋克"
+        },
+        {
+          "id": "32600",
+          "name": "獠牙重金属"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "恶拳与凶枪"
+      }
+    },
+    {
+      "value": "zzz:disc:9878f2378baa7383",
+      "name": "猎人与忠犬",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "震星迪斯科 雷暴重金属",
+      "drop_sets": [
+        {
+          "id": "31200",
+          "name": "震星迪斯科"
+        },
+        {
+          "id": "32400",
+          "name": "雷暴重金属"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "猎人与忠犬"
+      }
+    },
+    {
+      "value": "zzz:disc:8419a457c64a1a1b",
+      "name": "高塔与巨炮",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "啄木鸟电音 灵魂摇滚",
+      "drop_sets": [
+        {
+          "id": "31000",
+          "name": "啄木鸟电音"
+        },
+        {
+          "id": "31500",
+          "name": "灵魂摇滚"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "高塔与巨炮"
+      }
+    },
+    {
+      "value": "zzz:disc:212290b517fa2be2",
+      "name": "疯子与追随者",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "河豚电音 炎狱重金属",
+      "drop_sets": [
+        {
+          "id": "31100",
+          "name": "河豚电音"
+        },
+        {
+          "id": "32200",
+          "name": "炎狱重金属"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "疯子与追随者"
+      }
+    },
+    {
+      "value": "zzz:disc:c3b64a6978c7449b",
+      "name": "锐牙与钝斧",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "自由蓝调 极地重金属",
+      "drop_sets": [
+        {
+          "id": "31300",
+          "name": "自由蓝调"
+        },
+        {
+          "id": "32500",
+          "name": "极地重金属"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "锐牙与钝斧"
+      }
+    },
+    {
+      "value": "zzz:disc:9846904df7cffb48",
+      "name": "猎手与凶兽",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "混沌爵士 原始朋克",
+      "drop_sets": [
+        {
+          "id": "31800",
+          "name": "混沌爵士"
+        },
+        {
+          "id": "31900",
+          "name": "原始朋克"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "猎手与凶兽"
+      }
+    },
+    {
+      "value": "zzz:disc:e8b3a1c36e0cdb94",
+      "name": "怪兽二重奏",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "折枝剑歌 静听嘉音",
+      "drop_sets": [
+        {
+          "id": "32700",
+          "name": "折枝剑歌"
+        },
+        {
+          "id": "32800",
+          "name": "静听嘉音"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "怪兽二重奏"
+      }
+    },
+    {
+      "value": "zzz:disc:2e668e99c463b68f",
+      "name": "游侠与守卫",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "如影相随 法厄同之歌",
+      "drop_sets": [
+        {
+          "id": "32900",
+          "name": "如影相随"
+        },
+        {
+          "id": "33000",
+          "name": "法厄同之歌"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "游侠与守卫"
+      }
+    },
+    {
+      "value": "zzz:disc:7e38f876735532de",
+      "name": "口舌与刀兵",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "云岿如我 山大王",
+      "drop_sets": [
+        {
+          "id": "33100",
+          "name": "云岿如我"
+        },
+        {
+          "id": "33200",
+          "name": "山大王"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "口舌与刀兵"
+      }
+    },
+    {
+      "value": "zzz:disc:79072faf4b91dbb9",
+      "name": "铁律与狂徒",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "拂晓生花 月光骑士颂",
+      "drop_sets": [
+        {
+          "id": "33300",
+          "name": "拂晓生花"
+        },
+        {
+          "id": "33400",
+          "name": "月光骑士颂"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "铁律与狂徒"
+      }
+    },
+    {
+      "value": "zzz:disc:eef9a0e38d8b8bed",
+      "name": "诡步与重壁",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "沧浪行歌 流光咏叹",
+      "drop_sets": [
+        {
+          "id": "33500",
+          "name": "沧浪行歌"
+        },
+        {
+          "id": "33600",
+          "name": "流光咏叹"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "诡步与重壁"
+      }
+    },
+    {
+      "value": "zzz:disc:4919120525de6aa0",
+      "name": "伏龙与战车",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "雪兔梦游仙境 囚徒手记",
+      "drop_sets": [
+        {
+          "id": "33700",
+          "name": "雪兔梦游仙境"
+        },
+        {
+          "id": "33800",
+          "name": "囚徒手记"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "伏龙与战车"
+      }
+    },
+    {
+      "value": "zzz:disc:3c501dd12739422e",
+      "name": "机师与叛甲",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "呼啸沙龙 拂晓行纪",
+      "drop_sets": [
+        {
+          "id": "33900",
+          "name": "呼啸沙龙"
+        },
+        {
+          "id": "34000",
+          "name": "拂晓行纪"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "机师与叛甲"
+      }
+    },
+    {
+      "value": "zzz:disc:301cabc9a4f02bb8",
+      "name": "迅脊与裂爪",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "谶羽之誓 荆棘玫瑰",
+      "drop_sets": [
+        {
+          "id": "34100",
+          "name": "谶羽之誓"
+        },
+        {
+          "id": "34200",
+          "name": "荆棘玫瑰"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "迅脊与裂爪"
+      }
+    },
+    {
+      "value": "zzz:disc:f5acbcc0cc82e2e2",
+      "name": "扈从与私兵",
+      "category": "驱动盘",
+      "region": "区域巡防",
+      "drops": "星之碑 赤翼夜曲",
+      "drop_sets": [
+        {
+          "id": "34300",
+          "name": "星之碑"
+        },
+        {
+          "id": "34400",
+          "name": "赤翼夜曲"
+        }
+      ],
+      "power": 60,
+      "navigation_supported": false,
+      "navigation": {
+        "tab": "训练",
+        "section": "区域巡防",
+        "card": "扈从与私兵"
+      }
+    }
+  ],
+  "supplements": [
+    {
+      "value": "zzz:disc:f5acbcc0cc82e2e2",
+      "source": "绝区零 3.4「长日终尽」官方更新公告：区域巡防新增「扈从与私兵」，掉落星之碑、赤翼夜曲（巴哈姆特转载 https://forum.gamer.com.tw/C.php?bsn=74860&snA=11338&tnum=1，繁体「扈從與私兵」）",
+      "checked_at": "2026-12-02",
+      "live_verified": false
+    }
+  ],
+  "sources": {
+    "schema": 1,
+    "zzz_live_version": "3.4",
+    "version_reference": "https://static.nanoka.cc/manifest.json",
+    "version_verified_at": "2026-12-02",
+    "downloads": [
+      {
+        "url": "https://static.nanoka.cc/zzz/3.4/equipment.json",
+        "sha256": "0df1971f6ec6d9424ce1c110426ffa4e91530db31655720d9f1d0f15e34fa7fd",
+        "bytes": 55271
+      },
+      {
+        "url": "https://static.nanoka.cc/zzz/3.4/zh/item.json",
+        "sha256": "e4fb1c59b8ae93da702582d1a60c88715d28ccb685e977589c329bf1dd81da57",
+        "bytes": 1191432
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/index_new/cn/relic_sets.json",
+        "sha256": "67a6e79c2da965410a7d3ed602f733ab16c3d0088ab56d003f2a3d031777f142",
+        "bytes": 27105
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/index_new/cn/items.json",
+        "sha256": "f2d2e23900ed12573acb216dc91bbc9943a7eea7143eeae642ecb8797e80be3d",
+        "bytes": 992554
+      }
+    ],
+    "starrail_shadow_mapping": {
+      "reference": "https://honkai-star-rail.fandom.com/wiki/Stagnant_Shadow",
+      "verified_at": "2026-10-18",
+      "items": {
+        "锋芒之形": "110401",
+        "燔灼之形": "110412",
+        "霜晶之形": "110403",
+        "今宵之形": "110425",
+        "弦音之形": "110427",
+        "鸣雷之形": "110434"
+      },
+      "note": "Specific stage reward identity, not region-only inference. 鸣雷之形 source region is stale; this display mapping does not change navigation."
+    },
+    "guide": {
+      "repository": "https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon",
+      "revision": "6c508b543dc0341b80f4d42f494553c726055e9c",
+      "path": "assets/game_data/compendium_data.yml",
+      "sha256": "33a28eb3ffc3b49fc19083a1fbf66873bc88c6ff8aafcc886e3d1fad321096cc",
+      "license": "GPL-3.0"
+    }
+  },
+  "imported_at": "2026-12-02"
+}

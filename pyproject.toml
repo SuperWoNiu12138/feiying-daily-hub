@@ -1,0 +1,38 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "game-daily-hub"
+dynamic = ["version"]
+description = "Local PC game daily task manager with MCP"
+requires-python = ">=3.11"
+dependencies = [
+  "fastapi>=0.115,<1",
+  "uvicorn>=0.34,<1",
+  "mcp>=1.26,<2",
+  "httpx>=0.28,<1",
+  "filelock>=3.18,<4",
+  "psutil>=7,<8",
+  "pyjson5>=2,<3",
+  "PyYAML>=6,<7",
+  "maafw==5.14.3",
+  "opencv-python-headless>=4.10,<5",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<10"]
+desktop = ["pywebview>=6,<7", "pystray>=0.19,<1", "pillow>=11,<13", "pyinstaller>=6.16,<7"]
+
+[project.scripts]
+game-hub = "game_hub.__main__:main"
+game-hub-mcp = "game_hub.bridge:main"
+
+[tool.setuptools.dynamic]
+version = {attr = "game_hub.version.VERSION"}
+
+[tool.setuptools.packages.find]
+include = ["game_hub*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

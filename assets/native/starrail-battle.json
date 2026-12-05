@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "resolution": [
+    1920,
+    1080
+  ],
+  "auto_rect": [
+    1724,
+    26,
+    1804,
+    70
+  ],
+  "marker_rect": [
+    1846,
+    30,
+    1878,
+    65
+  ],
+  "off": "sr_battle_auto_off.png",
+  "on": "sr_battle_auto_on.png",
+  "marker": "sr_battle_pause_marker.png",
+  "source": "user prepared battle with auto explicitly off, 2026-10-18"
+}

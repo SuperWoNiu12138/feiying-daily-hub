@@ -1,0 +1,111 @@
+/* Hallmark · shape: app screen · genre: playful · theme: brand · redesign: full
+ * paper: var(--fy-fbf2f5, #fbf2f5) · accent: var(--fy-c7436a, #c7436a) · display: Microsoft YaHei UI · body: Microsoft YaHei UI
+ * nav: kept (top bar, game tabs, 设置 tab) · signature: the startup group, a login start that counts down before it runs · states: loading (controls disabled until read), error (inline alert), empty (history, auto-run games)
+ * axes: blush/system/rose · posture: settled · contrast: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V3 · weakest: V, one system face carries every role; kept because the brand ships it and Chinese UI text reads best in it */
+
+:root {
+  --set-paper: var(--fy-fbf2f5, #fbf2f5);
+  --set-surface: var(--fy-fffbfc, #fffbfc);
+  --set-ink: var(--fy-4a3440, #4a3440);
+  --set-muted: var(--fy-7d5f6f, #7d5f6f);
+  --set-line: var(--fy-f1dde4, #f1dde4);
+  --set-accent: var(--fy-c7436a, #c7436a);
+  --set-accent-soft: var(--fy-fde8ef, #fde8ef);
+  --set-accent-ink: var(--fy-a5304f, #a5304f);
+  --set-shadow: rgb(74 52 64 / 0.25);
+  --set-on-accent: #ffffff;
+  --set-warn: #a24a15;
+  --set-track: var(--fy-e6cfd8, #e6cfd8);
+  --set-focus: var(--fy-c7436a, #c7436a);
+  --set-face: "Microsoft YaHei UI", "Microsoft YaHei", system-ui, sans-serif;
+  --set-dur: 140ms;
+}
+
+/* The directory sits on the left and stays put while the groups scroll past it. */
+.settings { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 24px; align-items: start; padding: 16px 20px 24px; color: var(--set-ink); font-family: var(--set-face); min-width: 0; }
+.settings-body { display: grid; gap: 16px; min-width: 0; max-width: 960px; }
+
+.settings-jump { position: sticky; top: 92px; display: flex; flex-direction: column; gap: 4px; padding: 8px; border: 1px solid var(--set-line); border-radius: 14px; background: var(--set-surface); }
+.settings-jump button { width: 100%; justify-content: flex-start; text-align: left; border: 0; border-radius: 10px; padding: 10px 14px; background: transparent; color: var(--set-muted); font-size: 13px; }
+.settings-jump button:hover { background: var(--set-accent-soft); color: var(--set-ink); }
+.settings-jump button[aria-current] { background: var(--set-accent-soft); color: var(--set-accent-ink); font-weight: 600; }
+.settings-jump button:focus-visible,
+.settings-actions button:focus-visible,
+.history-row:focus-visible,
+.chip input:focus-visible + span,
+input.switch:focus-visible { outline: 2px solid var(--set-focus); outline-offset: 2px; }
+
+.settings-group { scroll-margin-top: 16px; border: 1px solid var(--set-line); border-radius: 14px; background: var(--set-surface); overflow: hidden; }
+.settings-group > h2 { margin: 0; padding: 16px 20px 12px; font-size: 15px; font-weight: 600; color: var(--set-ink); text-wrap: balance; }
+
+.settings-row { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 16px; padding: 12px 20px; border-top: 1px solid var(--set-line); }
+.settings-text { min-width: 0; }
+.settings-text strong { display: block; font-size: 14px; font-weight: 600; color: var(--set-ink); }
+.settings-text p { margin: 4px 0 0; font-size: 13px; line-height: 1.6; color: var(--set-muted); overflow-wrap: break-word; }
+.settings-sub { background: var(--set-paper); }
+.settings-confirm { grid-template-columns: minmax(0, 1fr); }
+.settings-warn, .settings-text .settings-warn { color: var(--set-warn); font-size: 13px; line-height: 1.6; margin: 4px 0 0; }
+.settings-note { margin: 0; padding: 12px 20px 16px; font-size: 13px; color: var(--set-muted); }
+.settings-error { margin: 0; padding: 12px 16px; border-radius: 10px; background: var(--set-accent-soft); color: var(--set-warn); font-size: 13px; }
+.settings-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+.settings-actions button { min-height: 36px; }
+.settings-row code { font-size: 12px; padding: 8px 12px; border-radius: 8px; background: var(--set-paper); color: var(--set-ink); }
+
+/* An on/off setting is a switch: the native checkbox, role="switch", drawn as a track and a thumb. */
+input.switch[role="switch"] { appearance: none; position: relative; flex: none; width: 44px; height: 26px; margin: 0; padding: 0; border: 0; border-radius: 999px; box-shadow: none; background: var(--set-track); cursor: pointer; transition: background-color var(--set-dur) ease; }
+input.switch::after { content: ""; position: absolute; top: 3px; left: 3px; width: 20px; height: 20px; border-radius: 50%; background: var(--set-surface); box-shadow: 0 1px 2px var(--set-shadow); transition: transform var(--set-dur) ease; }
+input.switch:checked { background: var(--set-accent); }
+input.switch:checked::after { transform: translateX(18px); }
+input.switch:hover:not(:disabled) { background: var(--set-muted); }
+input.switch:checked:hover:not(:disabled) { background: var(--set-accent); filter: brightness(0.95); }
+input.switch:active:not(:disabled)::after { transform: scale(0.92); }
+input.switch:checked:active:not(:disabled)::after { transform: translateX(18px) scale(0.92); }
+input.switch:disabled { cursor: not-allowed; opacity: 0.5; }
+
+.settings-chips { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 8px; }
+.chip { position: relative; display: inline-flex; cursor: pointer; }
+.chip input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+.chip span { display: inline-flex; align-items: baseline; gap: 8px; min-height: 36px; padding: 8px 16px; border: 1px solid var(--set-line); border-radius: 999px; background: var(--set-surface); color: var(--set-ink); font-size: 13px; transition: background-color var(--set-dur) ease, border-color var(--set-dur) ease; }
+.chip span small { font-size: 12px; color: var(--set-muted); }
+.chip:hover span { border-color: var(--set-accent); }
+.chip input:checked + span { background: var(--set-accent-soft); border-color: var(--set-accent); color: var(--set-accent-ink); font-weight: 600; }
+.chip input:disabled + span { opacity: 0.5; cursor: not-allowed; }
+
+/* A label: undo the app-wide label column (style.css) so the box and its unit sit on one line. */
+.settings-number { display: inline-flex; flex-direction: row; align-items: center; gap: 8px; margin: 0; font-size: 13px; color: var(--set-muted); white-space: nowrap; }
+.settings-number input { width: 96px; min-height: 36px; padding: 6px 12px; border: 1px solid var(--set-line); border-radius: 8px; background: var(--set-surface); color: var(--set-ink); font: inherit; font-variant-numeric: tabular-nums; text-align: right; }
+.settings-number input:hover:not(:disabled) { border-color: var(--set-accent); }
+.settings-number input:focus-visible { outline: 2px solid var(--set-focus); outline-offset: 2px; }
+.settings-number input:disabled { opacity: 0.5; cursor: not-allowed; }
+.settings-number input[type="time"] { width: 132px; cursor: pointer; }
+.settings-number input[type="time"]::-webkit-calendar-picker-indicator { width: 20px; height: 20px; padding: 4px; margin-left: 4px; cursor: pointer; border-radius: 6px; }
+.settings-number input[type="time"]::-webkit-calendar-picker-indicator:hover { background: var(--set-accent-soft); }
+
+/* The two embedded components keep their own wiring; inside a group they read as rows. */
+.settings-embed { padding: 0 20px 16px; }
+.settings-embed h2 { margin: 16px 0 8px; font-size: 15px; font-weight: 600; color: var(--set-ink); text-wrap: balance; }
+.settings-embed p { font-size: 13px; }
+
+.settings-group .history-row { display: flex; justify-content: space-between; gap: 12px; width: calc(100% - 40px); margin: 0 20px 8px; white-space: nowrap; }
+.settings-group .history-row span:first-child { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+
+@media (prefers-reduced-motion: reduce) {
+  input.switch, input.switch::after, .chip span { transition: none; }
+}
+
+@media (max-width: 760px) {
+  .settings { grid-template-columns: minmax(0, 1fr); padding: 12px; }
+  .settings-jump { top: 76px; z-index: 1; flex-direction: row; flex-wrap: wrap; }
+  .settings-group { scroll-margin-top: 112px; }
+  .settings-row { grid-template-columns: minmax(0, 1fr); }
+  .settings-actions, .settings-chips { justify-content: flex-start; }
+}
+/* Below the sticky top menu: jump targets land under it, not behind it; a narrow window lets the menu scroll away. */
+.settings-group { scroll-margin-top: 92px; }
+@media (max-width: 660px) { .settings-jump { top: 0; } .settings-group { scroll-margin-top: 0; } }
+.next-time { color: var(--set-ink); font-weight: 600; }
+
+/* The plain theme's header picture, shown at the size the header uses so the crop is what the user gets. */
+.settings-avatar { display: flex; align-items: center; gap: 14px; }
+.settings-avatar-face { width: 54px; height: 54px; flex-shrink: 0; border-radius: 50%; object-fit: cover; background: var(--set-accent-soft); box-shadow: 0 0 0 2px var(--set-line); }

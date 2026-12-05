@@ -1,0 +1,1398 @@
+{
+  "schema": 1,
+  "delivery": "remote-references",
+  "notice": "图标引用公开资料源，需联网加载；不发送配置或页面来源，加载失败仍保留名称。图标展示对应掉落套装／材料，不是导航或战斗校准证明。",
+  "equipment": {
+    "starrail": {
+      "101": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/101.png",
+        "label": "云无留迹的过客"
+      },
+      "102": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/102.png",
+        "label": "野穗伴行的快枪手"
+      },
+      "103": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/103.png",
+        "label": "净庭教宗的圣骑士"
+      },
+      "104": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/104.png",
+        "label": "密林卧雪的猎人"
+      },
+      "105": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/105.png",
+        "label": "街头出身的拳王"
+      },
+      "106": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/106.png",
+        "label": "戍卫风雪的铁卫"
+      },
+      "107": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/107.png",
+        "label": "熔岩锻铸的火匠"
+      },
+      "108": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/108.png",
+        "label": "繁星璀璨的天才"
+      },
+      "109": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/109.png",
+        "label": "激奏雷电的乐队"
+      },
+      "110": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/110.png",
+        "label": "晨昏交界的翔鹰"
+      },
+      "111": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/111.png",
+        "label": "流星追迹的怪盗"
+      },
+      "112": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/112.png",
+        "label": "盗匪荒漠的废土客"
+      },
+      "113": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/113.png",
+        "label": "宝命长存的莳者"
+      },
+      "114": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/114.png",
+        "label": "骇域漫游的信使"
+      },
+      "115": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/115.png",
+        "label": "毁烬焚骨的大公"
+      },
+      "116": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/116.png",
+        "label": "幽锁深牢的系囚"
+      },
+      "117": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/117.png",
+        "label": "死水深潜的先驱"
+      },
+      "118": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/118.png",
+        "label": "机心戏梦的钟表匠"
+      },
+      "119": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/119.png",
+        "label": "荡除蠹灾的铁骑"
+      },
+      "120": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/120.png",
+        "label": "风举云飞的勇烈"
+      },
+      "121": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/121.png",
+        "label": "重循苦旅的司铎"
+      },
+      "122": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/122.png",
+        "label": "识海迷坠的学者"
+      },
+      "123": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/123.png",
+        "label": "凯歌祝捷的英豪"
+      },
+      "124": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/124.png",
+        "label": "哀歌覆国的诗人"
+      },
+      "125": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/125.png",
+        "label": "烈阳惊雷的女武神"
+      },
+      "126": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/126.png",
+        "label": "恶海逐波的船长"
+      },
+      "127": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/127.png",
+        "label": "再创天地的救世主"
+      },
+      "128": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/128.png",
+        "label": "自匿星芒的隐士"
+      },
+      "129": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/129.png",
+        "label": "闪耀功勋的魔法少女"
+      },
+      "130": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/130.png",
+        "label": "应天涉远的卜者"
+      },
+      "131": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/131.png",
+        "label": "星如我见的领航员"
+      },
+      "132": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/132.png",
+        "label": "叩问天工的名冶"
+      },
+      "133": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/133.png",
+        "label": "戏梦点星的伶人"
+      },
+      "134": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/134.png",
+        "label": "贪噬禁果的异端"
+      },
+      "301": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/301.png",
+        "label": "太空封印站"
+      },
+      "302": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/302.png",
+        "label": "不老者的仙舟"
+      },
+      "303": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/303.png",
+        "label": "泛银河商业公司"
+      },
+      "304": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/304.png",
+        "label": "筑城者的贝洛伯格"
+      },
+      "305": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/305.png",
+        "label": "星体差分机"
+      },
+      "306": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/306.png",
+        "label": "停转的萨尔索图"
+      },
+      "307": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/307.png",
+        "label": "盗贼公国塔利亚"
+      },
+      "308": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/308.png",
+        "label": "生命的翁瓦克"
+      },
+      "309": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/309.png",
+        "label": "繁星竞技场"
+      },
+      "310": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/310.png",
+        "label": "折断的龙骨"
+      },
+      "311": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/311.png",
+        "label": "苍穹战线格拉默"
+      },
+      "312": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/312.png",
+        "label": "梦想之地匹诺康尼"
+      },
+      "313": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/313.png",
+        "label": "无主荒星茨冈尼亚"
+      },
+      "314": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/314.png",
+        "label": "出云显世与高天神国"
+      },
+      "315": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/315.png",
+        "label": "奔狼的都蓝王朝"
+      },
+      "316": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/316.png",
+        "label": "劫火莲灯铸炼宫"
+      },
+      "317": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/317.png",
+        "label": "沉陆海域露莎卡"
+      },
+      "318": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/318.png",
+        "label": "奇想蕉乐园"
+      },
+      "319": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/319.png",
+        "label": "谧宁拾骨地"
+      },
+      "320": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/320.png",
+        "label": "渊思寂虑的巨树"
+      },
+      "321": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/321.png",
+        "label": "妖精织梦的乐园"
+      },
+      "322": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/322.png",
+        "label": "沉欢醉饮的海隅"
+      },
+      "323": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/323.png",
+        "label": "永恒之地翁法罗斯"
+      },
+      "324": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/324.png",
+        "label": "天国@直播间"
+      },
+      "325": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/325.png",
+        "label": "零号关卡朋克洛德"
+      },
+      "326": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/326.png",
+        "label": "千星荟萃之城"
+      },
+      "327": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/327.png",
+        "label": "坠星启航地"
+      },
+      "328": {
+        "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/328.png",
+        "label": "寰宇生研院"
+      }
+    },
+    "zzz": {
+      "31000": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitWoodpeckerElectro.webp",
+        "label": "啄木鸟电音"
+      },
+      "31100": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitPufferElectro.webp",
+        "label": "河豚电音"
+      },
+      "31200": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitShockstarDisco.webp",
+        "label": "震星迪斯科"
+      },
+      "31300": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitFreedomBlues.webp",
+        "label": "自由蓝调"
+      },
+      "31400": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitHormonePunk.webp",
+        "label": "激素朋克"
+      },
+      "31500": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitSoulRock.webp",
+        "label": "灵魂摇滚"
+      },
+      "31600": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitSwingJazz.webp",
+        "label": "摇摆爵士"
+      },
+      "31800": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitChaosJazz.webp",
+        "label": "混沌爵士"
+      },
+      "31900": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitProtoPunk.webp",
+        "label": "原始朋克"
+      },
+      "32200": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitInfernoMetal.webp",
+        "label": "炎狱重金属"
+      },
+      "32300": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitChaosMetal.webp",
+        "label": "混沌重金属"
+      },
+      "32400": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitThunderMetal.webp",
+        "label": "雷暴重金属"
+      },
+      "32500": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitPolarMetal.webp",
+        "label": "极地重金属"
+      },
+      "32600": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitFangedMetal.webp",
+        "label": "獠牙重金属"
+      },
+      "32700": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitBranch%26BladeSong.webp",
+        "label": "折枝剑歌"
+      },
+      "32800": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitAstralVoice.webp",
+        "label": "静听嘉音"
+      },
+      "32900": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitShadow.webp",
+        "label": "如影相随"
+      },
+      "33000": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitSavior.webp",
+        "label": "法厄同之歌"
+      },
+      "33100": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitYunkuiTales.webp",
+        "label": "云岿如我"
+      },
+      "33200": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitKingoftheSummit.webp",
+        "label": "山大王"
+      },
+      "33300": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitDawnsBloom.webp",
+        "label": "拂晓生花"
+      },
+      "33400": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitMoonlightLullaby.webp",
+        "label": "月光骑士颂"
+      },
+      "33500": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitWhiteWaterBallad.webp",
+        "label": "沧浪行歌"
+      },
+      "33600": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitShiningAria.webp",
+        "label": "流光咏叹"
+      },
+      "33700": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitBunnyinWonderland.webp",
+        "label": "雪兔梦游仙境"
+      },
+      "33800": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitNotesFromtheChained.webp",
+        "label": "囚徒手记"
+      },
+      "33900": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitWutheringSalon.webp",
+        "label": "呼啸沙龙"
+      },
+      "34000": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitTheSkyAblaze.webp",
+        "label": "拂晓行纪"
+      },
+      "34100": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitFeatheredFate.webp",
+        "label": "谶羽之誓"
+      },
+      "34200": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitThornedRose.webp",
+        "label": "荆棘玫瑰"
+      },
+      "34300": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitMonumentoftheStar.webp",
+        "label": "星之碑"
+      },
+      "34400": {
+        "url": "https://static.nanoka.cc/assets/zzz/SuitBloodwingNocturne.webp",
+        "label": "赤翼夜曲"
+      }
+    }
+  },
+  "stages": {
+    "starrail": {
+      "sr:f3bd948e9cde1c57": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/327.png",
+          "label": "坠星启航地"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/328.png",
+          "label": "寰宇生研院"
+        }
+      ],
+      "sr:a94e2f1ef5ca1b41": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/325.png",
+          "label": "零号关卡朋克洛德"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/326.png",
+          "label": "千星荟萃之城"
+        }
+      ],
+      "sr:2144ad0cc0933b5f": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/323.png",
+          "label": "永恒之地翁法罗斯"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/324.png",
+          "label": "天国@直播间"
+        }
+      ],
+      "sr:b15d08ad294e9246": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/321.png",
+          "label": "妖精织梦的乐园"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/322.png",
+          "label": "沉欢醉饮的海隅"
+        }
+      ],
+      "sr:40922402fd77b8c8": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/319.png",
+          "label": "谧宁拾骨地"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/320.png",
+          "label": "渊思寂虑的巨树"
+        }
+      ],
+      "sr:96904f351794c669": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/317.png",
+          "label": "沉陆海域露莎卡"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/318.png",
+          "label": "奇想蕉乐园"
+        }
+      ],
+      "sr:a185f7c7c4e50733": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/315.png",
+          "label": "奔狼的都蓝王朝"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/316.png",
+          "label": "劫火莲灯铸炼宫"
+        }
+      ],
+      "sr:c281c858c9294b2a": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/313.png",
+          "label": "无主荒星茨冈尼亚"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/314.png",
+          "label": "出云显世与高天神国"
+        }
+      ],
+      "sr:5d082b60b5b8ae0b": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/311.png",
+          "label": "苍穹战线格拉默"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/312.png",
+          "label": "梦想之地匹诺康尼"
+        }
+      ],
+      "sr:154d55144e1250db": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/309.png",
+          "label": "繁星竞技场"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/310.png",
+          "label": "折断的龙骨"
+        }
+      ],
+      "sr:1e338e5d01df00e7": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/304.png",
+          "label": "筑城者的贝洛伯格"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/306.png",
+          "label": "停转的萨尔索图"
+        }
+      ],
+      "sr:53f088afde54bbc7": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/303.png",
+          "label": "泛银河商业公司"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/305.png",
+          "label": "星体差分机"
+        }
+      ],
+      "sr:ca5f66a24cf13e04": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/307.png",
+          "label": "盗贼公国塔利亚"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/308.png",
+          "label": "生命的翁瓦克"
+        }
+      ],
+      "sr:f6abe1ddae537fd7": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/301.png",
+          "label": "太空封印站"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/302.png",
+          "label": "不老者的仙舟"
+        }
+      ],
+      "sr:0bd67b4fa830d3d3": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/213.png",
+          "label": "漫游指南"
+        }
+      ],
+      "sr:dcfaa5caebefbaae": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/223.png",
+          "label": "提纯以太"
+        }
+      ],
+      "sr:df4471153d7d2a03": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/2.png",
+          "label": "信用点"
+        }
+      ],
+      "sr:c59320e1645d6003": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/213.png",
+          "label": "漫游指南"
+        }
+      ],
+      "sr:5403ae1c74a757fb": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/223.png",
+          "label": "提纯以太"
+        }
+      ],
+      "sr:05643ec7f5979b0f": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/2.png",
+          "label": "信用点"
+        }
+      ],
+      "sr:e549df71deb6d907": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/213.png",
+          "label": "漫游指南"
+        }
+      ],
+      "sr:41bfd703ed9de20a": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/223.png",
+          "label": "提纯以太"
+        }
+      ],
+      "sr:e960156adfab03e6": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/2.png",
+          "label": "信用点"
+        }
+      ],
+      "sr:66f946a758292b1d": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/213.png",
+          "label": "漫游指南"
+        }
+      ],
+      "sr:3b9f9a5f0fedff56": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/223.png",
+          "label": "提纯以太"
+        }
+      ],
+      "sr:cd180922b5c18a43": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/2.png",
+          "label": "信用点"
+        }
+      ],
+      "sr:9e5320e1b9fa5c41": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/213.png",
+          "label": "漫游指南"
+        }
+      ],
+      "sr:59abcd99d23f15e4": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/223.png",
+          "label": "提纯以太"
+        }
+      ],
+      "sr:a6c3f71aaff71caf": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/2.png",
+          "label": "信用点"
+        }
+      ],
+      "sr:8789ff7615be2d23": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110263.png",
+          "label": "《绒绒号》典藏版合集"
+        }
+      ],
+      "sr:d87f494d3a8bfd61": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110283.png",
+          "label": "万色，愚者自将"
+        }
+      ],
+      "sr:3d1e34acfc320b89": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110183.png",
+          "label": "月狂獠牙"
+        }
+      ],
+      "sr:712ee817b0952547": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110113.png",
+          "label": "净世残刃"
+        }
+      ],
+      "sr:1fe734fdcdfa489e": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110213.png",
+          "label": "神体琥珀"
+        }
+      ],
+      "sr:ab7f67f17b5ba4f5": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110143.png",
+          "label": "琥珀的坚守"
+        }
+      ],
+      "sr:c7c9ed7837b930d4": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110273.png",
+          "label": "天谴血矛"
+        }
+      ],
+      "sr:a3af189ca3fde032": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110193.png",
+          "label": "逆时一击"
+        }
+      ],
+      "sr:66df3ec90eb99af8": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110123.png",
+          "label": "逐星之矢"
+        }
+      ],
+      "sr:45f2bed817570953": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110243.png",
+          "label": "万相果实"
+        }
+      ],
+      "sr:4f1ceac1d9a598be": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110173.png",
+          "label": "永恒之花"
+        }
+      ],
+      "sr:43e0acf05b1f21c1": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110293.png",
+          "label": "银河沙盘"
+        }
+      ],
+      "sr:4d1df2f529124e94": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110203.png",
+          "label": "精致色稿"
+        }
+      ],
+      "sr:6f4e20ef450590bd": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110133.png",
+          "label": "智识之钥"
+        }
+      ],
+      "sr:65c96e86121bd52b": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110233.png",
+          "label": "天外乐章"
+        }
+      ],
+      "sr:ea6d72405c6bbe78": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110163.png",
+          "label": "群星乐章"
+        }
+      ],
+      "sr:4f540302728780dc": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110313.png",
+          "label": "法吉娜之心"
+        }
+      ],
+      "sr:d0eff0b6926a6802": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110223.png",
+          "label": "焚天之魔"
+        }
+      ],
+      "sr:acff724ea263d1ab": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110153.png",
+          "label": "沉沦黑曜"
+        }
+      ],
+      "sr:82dd0f61c42e4488": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110253.png",
+          "label": "阿赖耶华"
+        }
+      ],
+      "sr:ca523d04897c721c": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110431.png",
+          "label": "侵略凝块"
+        }
+      ],
+      "sr:56791f3a9f0464eb": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110421.png",
+          "label": "星际和平工作证"
+        }
+      ],
+      "sr:baf9c7ac24741554": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110411.png",
+          "label": "幽府通令"
+        }
+      ],
+      "sr:69ed252cbfe45b8c": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110401.png",
+          "label": "铁狼碎齿"
+        }
+      ],
+      "sr:e75b9b42c6ef00dc": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110432.png",
+          "label": "明辉日珥"
+        }
+      ],
+      "sr:496d4f9f06a49929": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110422.png",
+          "label": "忿火之心"
+        }
+      ],
+      "sr:d6b7c1583374a1d8": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110412.png",
+          "label": "过热钢刃"
+        }
+      ],
+      "sr:367289914fdadd45": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110402.png",
+          "label": "恒温晶壳"
+        }
+      ],
+      "sr:ca6d50fea18ad01f": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110433.png",
+          "label": "海妖残鳍"
+        }
+      ],
+      "sr:23978bc000bd89cc": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110423.png",
+          "label": "冷藏梦箱"
+        }
+      ],
+      "sr:2bb7c2fd1e497f9e": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110413.png",
+          "label": "苦寒晶壳"
+        }
+      ],
+      "sr:f14b5b29717d97be": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110403.png",
+          "label": "风雪之角"
+        }
+      ],
+      "sr:6bfb9d85b863c767": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110434.png",
+          "label": "狂雷扫弦"
+        }
+      ],
+      "sr:1cf282cf6bb7801b": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110424.png",
+          "label": "兽棺之钉"
+        }
+      ],
+      "sr:87a053400b8506be": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110414.png",
+          "label": "炼形者雷枝"
+        }
+      ],
+      "sr:1f1081526af6bc2a": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110434.png",
+          "label": "狂雷扫弦"
+        }
+      ],
+      "sr:7659d95eff6b2bc2": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110435.png",
+          "label": "暮晖烬蕾"
+        }
+      ],
+      "sr:3642f4176beec5e0": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110425.png",
+          "label": "一杯酩酊的时代"
+        }
+      ],
+      "sr:87b4904e676c55a9": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110415.png",
+          "label": "天人遗垢"
+        }
+      ],
+      "sr:147e93e7d00ccdfa": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110405.png",
+          "label": "暴风之眼"
+        }
+      ],
+      "sr:79b3a24ae4b971b8": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110443.png",
+          "label": "嗤笑丑面"
+        }
+      ],
+      "sr:107eb46ee025c521": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110436.png",
+          "label": "暗帷月华"
+        }
+      ],
+      "sr:7fba5a79b4964a80": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110426.png",
+          "label": "炙梦喷枪"
+        }
+      ],
+      "sr:40d4c507477a7ee1": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110416.png",
+          "label": "苍猿之钉"
+        }
+      ],
+      "sr:d500bc741518e963": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110406.png",
+          "label": "虚幻铸铁"
+        }
+      ],
+      "sr:1bc76d8d0867c1c4": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110437.png",
+          "label": "纷争先兆"
+        }
+      ],
+      "sr:5ff3147b832443c4": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110427.png",
+          "label": "一曲合弦的幻景"
+        }
+      ],
+      "sr:cfbca645a904cbfd": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110417.png",
+          "label": "镇灵敕符"
+        }
+      ],
+      "sr:f863380e915bb364": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/item/110407.png",
+          "label": "往日之影的金饰"
+        }
+      ],
+      "sr:502d820b633d2abc": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/131.png",
+          "label": "星如我见的领航员"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/132.png",
+          "label": "叩问天工的名冶"
+        }
+      ],
+      "sr:4c51292cf8f28b4a": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/129.png",
+          "label": "闪耀功勋的魔法少女"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/130.png",
+          "label": "应天涉远的卜者"
+        }
+      ],
+      "sr:fe2a9d816b3f1816": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/127.png",
+          "label": "再创天地的救世主"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/128.png",
+          "label": "自匿星芒的隐士"
+        }
+      ],
+      "sr:85b9d6327e6c85fb": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/125.png",
+          "label": "烈阳惊雷的女武神"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/126.png",
+          "label": "恶海逐波的船长"
+        }
+      ],
+      "sr:57432232391e39cd": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/123.png",
+          "label": "凯歌祝捷的英豪"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/124.png",
+          "label": "哀歌覆国的诗人"
+        }
+      ],
+      "sr:c7a50e978134a107": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/121.png",
+          "label": "重循苦旅的司铎"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/122.png",
+          "label": "识海迷坠的学者"
+        }
+      ],
+      "sr:9d46f44513ba72b9": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/119.png",
+          "label": "荡除蠹灾的铁骑"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/120.png",
+          "label": "风举云飞的勇烈"
+        }
+      ],
+      "sr:d6b8d0dcba19f174": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/117.png",
+          "label": "死水深潜的先驱"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/118.png",
+          "label": "机心戏梦的钟表匠"
+        }
+      ],
+      "sr:da488b873086ae4f": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/115.png",
+          "label": "毁烬焚骨的大公"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/116.png",
+          "label": "幽锁深牢的系囚"
+        }
+      ],
+      "sr:b6bbc43206968948": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/113.png",
+          "label": "宝命长存的莳者"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/114.png",
+          "label": "骇域漫游的信使"
+        }
+      ],
+      "sr:bfbf425942b0b803": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/107.png",
+          "label": "熔岩锻铸的火匠"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/112.png",
+          "label": "盗匪荒漠的废土客"
+        }
+      ],
+      "sr:9b73e87dd8cb5956": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/103.png",
+          "label": "净庭教宗的圣骑士"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/109.png",
+          "label": "激奏雷电的乐队"
+        }
+      ],
+      "sr:0f9a910b4eaf4ee9": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/106.png",
+          "label": "戍卫风雪的铁卫"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/108.png",
+          "label": "繁星璀璨的天才"
+        }
+      ],
+      "sr:4dca80eec9d3f0ec": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/101.png",
+          "label": "云无留迹的过客"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/102.png",
+          "label": "野穗伴行的快枪手"
+        }
+      ],
+      "sr:e764181f214328b1": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/105.png",
+          "label": "街头出身的拳王"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/111.png",
+          "label": "流星追迹的怪盗"
+        }
+      ],
+      "sr:93c16782a36504ba": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/104.png",
+          "label": "密林卧雪的猎人"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/110.png",
+          "label": "晨昏交界的翔鹰"
+        }
+      ],
+      "sr:a1a6cc12ebdddce7": [
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/133.png",
+          "label": "戏梦点星的伶人"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/icon/relic/134.png",
+          "label": "贪噬禁果的异端"
+        }
+      ]
+    },
+    "zzz": {
+      "zzz:material:e6969b5442aee73a": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/RoleExp03.webp",
+          "label": "资深调查员记录"
+        }
+      ],
+      "zzz:material:02135ca0b38447da": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/WeaponExp03.webp",
+          "label": "音擎能源模块"
+        }
+      ],
+      "zzz:material:3021a9d005f7ad9d": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/IconCoin.webp",
+          "label": "丁尼"
+        }
+      ],
+      "zzz:material:4a3152640fbad360": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/EquipStarUp03.webp",
+          "label": "以太镀剂"
+        }
+      ],
+      "zzz:material:cf577c0c8f3dbe41": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/AvatarRankArmorer02.webp",
+          "label": "高阶锋御认证章"
+        }
+      ],
+      "zzz:material:e0fe26f5035515b7": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/AvatarRankRuin02.webp",
+          "label": "高阶命破认证章"
+        }
+      ],
+      "zzz:material:1071c084cb6b9d59": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/AvatarRankDamage02.webp",
+          "label": "高阶强攻认证章"
+        }
+      ],
+      "zzz:material:cca6a3f392d64a2e": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/AvatarRankStun02.webp",
+          "label": "高阶击破认证章"
+        }
+      ],
+      "zzz:material:c7044abb361502c7": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/AvatarRankBuff02.webp",
+          "label": "高阶异常认证章"
+        }
+      ],
+      "zzz:material:d4af3a23a89991c7": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/AvatarRankSupport02.webp",
+          "label": "高阶支援认证章"
+        }
+      ],
+      "zzz:material:d3468b4fcd561512": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/AvatarRankShield02.webp",
+          "label": "高阶防护认证章"
+        }
+      ],
+      "zzz:material:7e459f1994679033": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/WeaponRankArmorer03.webp",
+          "label": "特化型锋御组件"
+        }
+      ],
+      "zzz:material:138be8261e33f466": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/WeaponRankRuin03.webp",
+          "label": "特化型命破组件"
+        }
+      ],
+      "zzz:material:8ec31ea3b1259087": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/WeaponRankDamage03.webp",
+          "label": "特化型强攻组件"
+        }
+      ],
+      "zzz:material:3dca48532069b29b": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/WeaponRankStun03.webp",
+          "label": "特化型击破组件"
+        }
+      ],
+      "zzz:material:b2656f3421d33c26": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/WeaponRankBuff03.webp",
+          "label": "特化型异常组件"
+        }
+      ],
+      "zzz:material:55e25c918bba4470": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/WeaponRankSupport03.webp",
+          "label": "特化型支援组件"
+        }
+      ],
+      "zzz:material:cbc597d20aae4c70": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/WeaponRankShield03.webp",
+          "label": "特化型防护组件"
+        }
+      ],
+      "zzz:material:055708805ef1414c": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/RoleSkillExpPhysDmg01.webp",
+          "label": "特化物理芯片"
+        }
+      ],
+      "zzz:skill:heating-test": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/RoleSkillExpFire01.webp",
+          "label": "特化引燃芯片"
+        }
+      ],
+      "zzz:material:ee6a40b9563b7d4e": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/RoleSkillExpIce01.webp",
+          "label": "特化冰结芯片"
+        }
+      ],
+      "zzz:material:8d75ae5c1ecbe5d9": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/RoleSkillExpThunder01.webp",
+          "label": "特化电击芯片"
+        }
+      ],
+      "zzz:material:a6944cc3618f030d": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/RoleSkillExpWind01.webp",
+          "label": "特化风蚀芯片"
+        }
+      ],
+      "zzz:material:6340817fc13b95b2": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/RoleSkillExpEther01.webp",
+          "label": "特化以太芯片"
+        }
+      ],
+      "zzz:material:f8355f75cbe0baf3": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/RoleSkillExpLight01.webp",
+          "label": "特化流明芯片"
+        }
+      ],
+      "zzz:disc:a4726a681eb85c42": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitSwingJazz.webp",
+          "label": "摇摆爵士"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitChaosMetal.webp",
+          "label": "混沌重金属"
+        }
+      ],
+      "zzz:disc:01e42dd3e9eb3d7d": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitHormonePunk.webp",
+          "label": "激素朋克"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitFangedMetal.webp",
+          "label": "獠牙重金属"
+        }
+      ],
+      "zzz:disc:9878f2378baa7383": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitShockstarDisco.webp",
+          "label": "震星迪斯科"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitThunderMetal.webp",
+          "label": "雷暴重金属"
+        }
+      ],
+      "zzz:disc:8419a457c64a1a1b": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitWoodpeckerElectro.webp",
+          "label": "啄木鸟电音"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitSoulRock.webp",
+          "label": "灵魂摇滚"
+        }
+      ],
+      "zzz:disc:212290b517fa2be2": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitPufferElectro.webp",
+          "label": "河豚电音"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitInfernoMetal.webp",
+          "label": "炎狱重金属"
+        }
+      ],
+      "zzz:disc:c3b64a6978c7449b": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitFreedomBlues.webp",
+          "label": "自由蓝调"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitPolarMetal.webp",
+          "label": "极地重金属"
+        }
+      ],
+      "zzz:disc:9846904df7cffb48": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitChaosJazz.webp",
+          "label": "混沌爵士"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitProtoPunk.webp",
+          "label": "原始朋克"
+        }
+      ],
+      "zzz:disc:e8b3a1c36e0cdb94": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitBranch%26BladeSong.webp",
+          "label": "折枝剑歌"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitAstralVoice.webp",
+          "label": "静听嘉音"
+        }
+      ],
+      "zzz:disc:2e668e99c463b68f": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitShadow.webp",
+          "label": "如影相随"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitSavior.webp",
+          "label": "法厄同之歌"
+        }
+      ],
+      "zzz:disc:7e38f876735532de": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitYunkuiTales.webp",
+          "label": "云岿如我"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitKingoftheSummit.webp",
+          "label": "山大王"
+        }
+      ],
+      "zzz:disc:79072faf4b91dbb9": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitDawnsBloom.webp",
+          "label": "拂晓生花"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitMoonlightLullaby.webp",
+          "label": "月光骑士颂"
+        }
+      ],
+      "zzz:disc:eef9a0e38d8b8bed": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitWhiteWaterBallad.webp",
+          "label": "沧浪行歌"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitShiningAria.webp",
+          "label": "流光咏叹"
+        }
+      ],
+      "zzz:disc:4919120525de6aa0": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitBunnyinWonderland.webp",
+          "label": "雪兔梦游仙境"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitNotesFromtheChained.webp",
+          "label": "囚徒手记"
+        }
+      ],
+      "zzz:disc:3c501dd12739422e": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitWutheringSalon.webp",
+          "label": "呼啸沙龙"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitTheSkyAblaze.webp",
+          "label": "拂晓行纪"
+        }
+      ],
+      "zzz:disc:301cabc9a4f02bb8": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitFeatheredFate.webp",
+          "label": "谶羽之誓"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitThornedRose.webp",
+          "label": "荆棘玫瑰"
+        }
+      ],
+      "zzz:disc:f5acbcc0cc82e2e2": [
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitMonumentoftheStar.webp",
+          "label": "星之碑"
+        },
+        {
+          "url": "https://static.nanoka.cc/assets/zzz/SuitBloodwingNocturne.webp",
+          "label": "赤翼夜曲"
+        }
+      ]
+    }
+  },
+  "imported_at": "2026-12-02"
+}

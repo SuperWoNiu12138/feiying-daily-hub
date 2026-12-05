@@ -1,0 +1,20 @@
+.venv/
+.tmp/
+data/
+frontend/node_modules/
+frontend/dist/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.egg-info/
+maaend-help*.txt
+desktop/
+external/
+
+# Downloaded at build time from MaaCommonAssets (see scripts/fetch-ocr-model.py)
+assets/native/model/ocr/*.onnx
+assets/native/model/ocr/keys.txt
+assets/hub.ico
+
+# Written by the 开机自启 switch (game_hub/autostart.py)
+/autostart.cmd

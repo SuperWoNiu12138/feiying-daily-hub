@@ -1,0 +1,784 @@
+{
+  "schema": 1,
+  "game": "starrail",
+  "imported_at": "2026-10-16",
+  "stages": [
+    {
+      "value": "sr:f3bd948e9cde1c57",
+      "name": "虫虫来袭",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "坠星启航地 寰宇生研院",
+      "power": 40
+    },
+    {
+      "value": "sr:a94e2f1ef5ca1b41",
+      "name": "鎏金追忆",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "零号关卡朋克洛德 千星荟萃之城",
+      "power": 40
+    },
+    {
+      "value": "sr:2144ad0cc0933b5f",
+      "name": "西风丛中",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "永恒之地翁法罗斯 天国@直播间",
+      "power": 40
+    },
+    {
+      "value": "sr:b15d08ad294e9246",
+      "name": "月下朱殷",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "妖精织梦的乐园 沉欢醉饮的海隅",
+      "power": 40
+    },
+    {
+      "value": "sr:40922402fd77b8c8",
+      "name": "纷争不休",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "谧宁拾骨地 渊思寂虑的巨树",
+      "power": 40
+    },
+    {
+      "value": "sr:96904f351794c669",
+      "name": "蠹役饥肠",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "沉陆海域露莎卡 奇想蕉乐园",
+      "power": 40
+    },
+    {
+      "value": "sr:a185f7c7c4e50733",
+      "name": "永恒笑剧",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "奔狼的都蓝王朝 劫火莲灯铸炼宫",
+      "power": 40
+    },
+    {
+      "value": "sr:c281c858c9294b2a",
+      "name": "伴你入眠",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "无主荒星茨冈尼亚 出云显世与高天神国",
+      "power": 40
+    },
+    {
+      "value": "sr:5d082b60b5b8ae0b",
+      "name": "天剑如雨",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "苍穹战线格拉默 梦想之地匹诺康尼",
+      "power": 40
+    },
+    {
+      "value": "sr:154d55144e1250db",
+      "name": "孽果盘生",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "繁星竞技场 折断的龙骨",
+      "power": 40
+    },
+    {
+      "value": "sr:1e338e5d01df00e7",
+      "name": "百年冻土",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "筑城者的贝洛伯格 停转的萨尔索图",
+      "power": 40
+    },
+    {
+      "value": "sr:53f088afde54bbc7",
+      "name": "温柔话语",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "泛银河商业公司 星体差分机",
+      "power": 40
+    },
+    {
+      "value": "sr:ca5f66a24cf13e04",
+      "name": "浴火钢心",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "盗贼公园塔利亚 生命的翁瓦克",
+      "power": 40
+    },
+    {
+      "value": "sr:f6abe1ddae537fd7",
+      "name": "坚城不倒",
+      "category": "饰品提取",
+      "region": "",
+      "drops": "太空封印站 不老者的仙舟",
+      "power": 40
+    },
+    {
+      "value": "sr:0bd67b4fa830d3d3",
+      "name": "回忆之蕾",
+      "category": "拟造花萼（金）",
+      "region": "绘世学院",
+      "drops": "角色经验-二相乐园",
+      "power": 10
+    },
+    {
+      "value": "sr:dcfaa5caebefbaae",
+      "name": "以太之蕾",
+      "category": "拟造花萼（金）",
+      "region": "鸽川区",
+      "drops": "光锥经验-二相乐园",
+      "power": 10
+    },
+    {
+      "value": "sr:df4471153d7d2a03",
+      "name": "藏珍之蕾",
+      "category": "拟造花萼（金）",
+      "region": "鸽川区",
+      "drops": "信用点-二相乐园",
+      "power": 10
+    },
+    {
+      "value": "sr:c59320e1645d6003",
+      "name": "回忆之蕾",
+      "category": "拟造花萼（金）",
+      "region": "「神谕圣地」雅努萨波利斯",
+      "drops": "角色经验-翁法罗斯",
+      "power": 10
+    },
+    {
+      "value": "sr:5403ae1c74a757fb",
+      "name": "以太之蕾",
+      "category": "拟造花萼（金）",
+      "region": "「纷争荒墟」悬锋城",
+      "drops": "光锥经验-翁法罗斯",
+      "power": 10
+    },
+    {
+      "value": "sr:05643ec7f5979b0f",
+      "name": "藏珍之蕾",
+      "category": "拟造花萼（金）",
+      "region": "「呓语密林」神悟树庭",
+      "drops": "信用点-翁法罗斯",
+      "power": 10
+    },
+    {
+      "value": "sr:e549df71deb6d907",
+      "name": "回忆之蕾",
+      "category": "拟造花萼（金）",
+      "region": "筑梦边境",
+      "drops": "角色经验-匹诺康尼",
+      "power": 10
+    },
+    {
+      "value": "sr:41bfd703ed9de20a",
+      "name": "以太之蕾",
+      "category": "拟造花萼（金）",
+      "region": "稚子的梦",
+      "drops": "光锥经验-匹诺康尼",
+      "power": 10
+    },
+    {
+      "value": "sr:e960156adfab03e6",
+      "name": "藏珍之蕾",
+      "category": "拟造花萼（金）",
+      "region": "「白日梦」酒店-梦境",
+      "drops": "信用点-匹诺康尼",
+      "power": 10
+    },
+    {
+      "value": "sr:66f946a758292b1d",
+      "name": "回忆之蕾",
+      "category": "拟造花萼（金）",
+      "region": "流云渡",
+      "drops": "角色经验-仙舟「罗浮」",
+      "power": 10
+    },
+    {
+      "value": "sr:3b9f9a5f0fedff56",
+      "name": "以太之蕾",
+      "category": "拟造花萼（金）",
+      "region": "太卜司",
+      "drops": "光锥经验-仙舟「罗浮」",
+      "power": 10
+    },
+    {
+      "value": "sr:cd180922b5c18a43",
+      "name": "藏珍之蕾",
+      "category": "拟造花萼（金）",
+      "region": "工造司",
+      "drops": "信用点-仙舟「罗浮」",
+      "power": 10
+    },
+    {
+      "value": "sr:9e5320e1b9fa5c41",
+      "name": "回忆之蕾",
+      "category": "拟造花萼（金）",
+      "region": "城郊雪原",
+      "drops": "角色经验-雅利洛-VI",
+      "power": 10
+    },
+    {
+      "value": "sr:59abcd99d23f15e4",
+      "name": "以太之蕾",
+      "category": "拟造花萼（金）",
+      "region": "边缘通路",
+      "drops": "光锥经验-雅利洛-VI",
+      "power": 10
+    },
+    {
+      "value": "sr:a6c3f71aaff71caf",
+      "name": "藏珍之蕾",
+      "category": "拟造花萼（金）",
+      "region": "大矿区",
+      "drops": "信用点-雅利洛-VI",
+      "power": 10
+    },
+    {
+      "value": "sr:8789ff7615be2d23",
+      "name": "欢愉之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "「世界尽头」酒馆",
+      "drops": "欢愉-「世界尽头」酒馆",
+      "power": 10
+    },
+    {
+      "value": "sr:d87f494d3a8bfd61",
+      "name": "毁灭之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "渡画泉隐",
+      "drops": "毁灭-渡画泉隐",
+      "power": 10
+    },
+    {
+      "value": "sr:3d1e34acfc320b89",
+      "name": "毁灭之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "麟渊境",
+      "drops": "毁灭-麟渊境",
+      "power": 10
+    },
+    {
+      "value": "sr:712ee817b0952547",
+      "name": "毁灭之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "收容舱段",
+      "drops": "毁灭-收容舱段",
+      "power": 10
+    },
+    {
+      "value": "sr:1fe734fdcdfa489e",
+      "name": "存护之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "克劳克影视乐园",
+      "drops": "存护-克劳克影视乐园",
+      "power": 10
+    },
+    {
+      "value": "sr:ab7f67f17b5ba4f5",
+      "name": "存护之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "支援舱段",
+      "drops": "存护-支援舱段",
+      "power": 10
+    },
+    {
+      "value": "sr:c7c9ed7837b930d4",
+      "name": "巡猎之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "「葬忆彼岸」时光归墟",
+      "drops": "巡猎-「葬忆彼岸」时光归墟",
+      "power": 10
+    },
+    {
+      "value": "sr:a3af189ca3fde032",
+      "name": "巡猎之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "苏乐达TM热砂海选会场",
+      "drops": "巡猎-苏乐达TM热砂海选会场",
+      "power": 10
+    },
+    {
+      "value": "sr:66df3ec90eb99af8",
+      "name": "巡猎之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "城郊雪原",
+      "drops": "巡猎-城郊雪原",
+      "power": 10
+    },
+    {
+      "value": "sr:45f2bed817570953",
+      "name": "丰饶之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "绥园",
+      "drops": "丰饶-绥园",
+      "power": 10
+    },
+    {
+      "value": "sr:4f1ceac1d9a598be",
+      "name": "丰饶之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "边缘通路",
+      "drops": "丰饶-边缘通路",
+      "power": 10
+    },
+    {
+      "value": "sr:43e0acf05b1f21c1",
+      "name": "智识之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "海原电视塔",
+      "drops": "智识-海原电视塔",
+      "power": 10
+    },
+    {
+      "value": "sr:4d1df2f529124e94",
+      "name": "智识之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "匹诺康尼大剧院",
+      "drops": "智识-匹诺康尼大剧院",
+      "power": 10
+    },
+    {
+      "value": "sr:6f4e20ef450590bd",
+      "name": "智识之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "铆钉阵",
+      "drops": "智识-铆钉阵",
+      "power": 10
+    },
+    {
+      "value": "sr:65c96e86121bd52b",
+      "name": "同谐之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "「白日梦」酒店-梦境",
+      "drops": "同谐-「白日梦」酒店-梦境",
+      "power": 10
+    },
+    {
+      "value": "sr:ea6d72405c6bbe78",
+      "name": "同谐之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "机械聚落",
+      "drops": "同谐-机械聚落",
+      "power": 10
+    },
+    {
+      "value": "sr:4f540302728780dc",
+      "name": "虚无之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "「辉痕圣林」神悟树庭",
+      "drops": "虚无-「辉痕圣林」神悟树庭",
+      "power": 10
+    },
+    {
+      "value": "sr:d0eff0b6926a6802",
+      "name": "虚无之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "丹鼎司",
+      "drops": "虚无-丹鼎司",
+      "power": 10
+    },
+    {
+      "value": "sr:acff724ea263d1ab",
+      "name": "虚无之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "大矿区",
+      "drops": "虚无-大矿区",
+      "power": 10
+    },
+    {
+      "value": "sr:82dd0f61c42e4488",
+      "name": "记忆之蕾",
+      "category": "拟造花萼（赤）",
+      "region": "「纷争荒墟」悬锋城",
+      "drops": "记忆-「纷争荒墟」悬锋城",
+      "power": 10
+    },
+    {
+      "value": "sr:ca523d04897c721c",
+      "name": "溟簇之形",
+      "category": "凝滞虚影",
+      "region": "「龙骸古城」斯缇科西亚",
+      "drops": "物理-溟簇之形",
+      "power": 30
+    },
+    {
+      "value": "sr:56791f3a9f0464eb",
+      "name": "职司之形",
+      "category": "凝滞虚影",
+      "region": "克劳克影视乐园",
+      "drops": "物理-职司之形",
+      "power": 30
+    },
+    {
+      "value": "sr:baf9c7ac24741554",
+      "name": "幽府之形",
+      "category": "凝滞虚影",
+      "region": "绥园",
+      "drops": "物理-幽府之形",
+      "power": 30
+    },
+    {
+      "value": "sr:69ed252cbfe45b8c",
+      "name": "锋芒之形",
+      "category": "凝滞虚影",
+      "region": "大矿区",
+      "drops": "物理-锋芒之形",
+      "power": 30
+    },
+    {
+      "value": "sr:e75b9b42c6ef00dc",
+      "name": "残灰之形",
+      "category": "凝滞虚影",
+      "region": "「神谕圣地」雅努萨波利斯",
+      "drops": "火-残灰之形",
+      "power": 30
+    },
+    {
+      "value": "sr:496d4f9f06a49929",
+      "name": "嗔怒之形",
+      "category": "凝滞虚影",
+      "region": "朝露公馆",
+      "drops": "火-嗔怒之形",
+      "power": 30
+    },
+    {
+      "value": "sr:d6b7c1583374a1d8",
+      "name": "燔灼之形",
+      "category": "凝滞虚影",
+      "region": "大矿区",
+      "drops": "火-燔灼之形",
+      "power": 30
+    },
+    {
+      "value": "sr:367289914fdadd45",
+      "name": "炎华之形",
+      "category": "凝滞虚影",
+      "region": "铁卫禁区",
+      "drops": "火-炎华之形",
+      "power": 30
+    },
+    {
+      "value": "sr:ca6d50fea18ad01f",
+      "name": "塞壬之形",
+      "category": "凝滞虚影",
+      "region": "「酣歌海垠」斯缇科西亚",
+      "drops": "冰-塞壬之形",
+      "power": 30
+    },
+    {
+      "value": "sr:23978bc000bd89cc",
+      "name": "冰酿之形",
+      "category": "凝滞虚影",
+      "region": "「白日梦」酒店-梦境",
+      "drops": "冰-冰酿之形",
+      "power": 30
+    },
+    {
+      "value": "sr:2bb7c2fd1e497f9e",
+      "name": "冰棱之形",
+      "category": "凝滞虚影",
+      "region": "流云渡",
+      "drops": "冰-冰棱之形",
+      "power": 30
+    },
+    {
+      "value": "sr:f14b5b29717d97be",
+      "name": "霜晶之形",
+      "category": "凝滞虚影",
+      "region": "残响回廊",
+      "drops": "冰-霜晶之形",
+      "power": 30
+    },
+    {
+      "value": "sr:6bfb9d85b863c767",
+      "name": "音爆之形",
+      "category": "凝滞虚影",
+      "region": "鸽川区",
+      "drops": "雷-音爆之形",
+      "power": 30
+    },
+    {
+      "value": "sr:1cf282cf6bb7801b",
+      "name": "机狼之形",
+      "category": "凝滞虚影",
+      "region": "幽囚狱",
+      "drops": "雷-机狼之形",
+      "power": 30
+    },
+    {
+      "value": "sr:87a053400b8506be",
+      "name": "震厄之形",
+      "category": "凝滞虚影",
+      "region": "廻星港",
+      "drops": "雷-震厄之形",
+      "power": 30
+    },
+    {
+      "value": "sr:1f1081526af6bc2a",
+      "name": "鸣雷之形",
+      "category": "凝滞虚影",
+      "region": "廻星港",
+      "drops": "雷-鸣雷之形",
+      "power": 30
+    },
+    {
+      "value": "sr:7659d95eff6b2bc2",
+      "name": "烬日之形",
+      "category": "凝滞虚影",
+      "region": "「穹顶关塞」晨昏之眼",
+      "drops": "风-烬日之形",
+      "power": 30
+    },
+    {
+      "value": "sr:3642f4176beec5e0",
+      "name": "今宵之形",
+      "category": "凝滞虚影",
+      "region": "匹诺康尼大剧院",
+      "drops": "风-今宵之形",
+      "power": 30
+    },
+    {
+      "value": "sr:87b4904e676c55a9",
+      "name": "天人之形",
+      "category": "凝滞虚影",
+      "region": "丹鼎司",
+      "drops": "风-天人之形",
+      "power": 30
+    },
+    {
+      "value": "sr:147e93e7d00ccdfa",
+      "name": "巽风之形",
+      "category": "凝滞虚影",
+      "region": "铆钉阵",
+      "drops": "风-巽风之形",
+      "power": 30
+    },
+    {
+      "value": "sr:79b3a24ae4b971b8",
+      "name": "吞噬之形",
+      "category": "凝滞虚影",
+      "region": "渡画泉隐",
+      "drops": "量子-吞噬之形",
+      "power": 30
+    },
+    {
+      "value": "sr:107eb46ee025c521",
+      "name": "凛月之形",
+      "category": "凝滞虚影",
+      "region": "「呓语密林」神悟树庭",
+      "drops": "量子-凛月之形",
+      "power": 30
+    },
+    {
+      "value": "sr:7fba5a79b4964a80",
+      "name": "焦炙之形",
+      "category": "凝滞虚影",
+      "region": "筑梦边境",
+      "drops": "量子-焦炙之形",
+      "power": 30
+    },
+    {
+      "value": "sr:40d4c507477a7ee1",
+      "name": "孽兽之形",
+      "category": "凝滞虚影",
+      "region": "麟渊境",
+      "drops": "量子-孽兽之形",
+      "power": 30
+    },
+    {
+      "value": "sr:d500bc741518e963",
+      "name": "空海之形",
+      "category": "凝滞虚影",
+      "region": "基座舱段",
+      "drops": "量子-空海之形",
+      "power": 30
+    },
+    {
+      "value": "sr:1bc76d8d0867c1c4",
+      "name": "役轮之形",
+      "category": "凝滞虚影",
+      "region": "「命运重渊」雅努萨波利斯",
+      "drops": "虚数-役轮之形",
+      "power": 30
+    },
+    {
+      "value": "sr:5ff3147b832443c4",
+      "name": "弦音之形",
+      "category": "凝滞虚影",
+      "region": "匹诺康尼大剧院",
+      "drops": "虚数-弦音之形",
+      "power": 30
+    },
+    {
+      "value": "sr:cfbca645a904cbfd",
+      "name": "偃偶之形",
+      "category": "凝滞虚影",
+      "region": "工造司",
+      "drops": "虚数-偃偶之形",
+      "power": 30
+    },
+    {
+      "value": "sr:f863380e915bb364",
+      "name": "幻光之形",
+      "category": "凝滞虚影",
+      "region": "边缘通路",
+      "drops": "虚数-幻光之形",
+      "power": 30
+    },
+    {
+      "value": "sr:502d820b633d2abc",
+      "name": "观火之径",
+      "category": "侵蚀隧洞",
+      "region": "观览云岛站",
+      "drops": "星如我见的领航员/叩问天工的名冶",
+      "power": 40
+    },
+    {
+      "value": "sr:4c51292cf8f28b4a",
+      "name": "魔占之径",
+      "category": "侵蚀隧洞",
+      "region": "绘世学院",
+      "drops": "闪耀功勋的魔法少女/应天涉远的卜者",
+      "power": 40
+    },
+    {
+      "value": "sr:fe2a9d816b3f1816",
+      "name": "隐救之径",
+      "category": "侵蚀隧洞",
+      "region": "「全世矩阵」无名泰坦大墓",
+      "drops": "再创天地的救世主 自匿星芒的隐士",
+      "power": 40
+    },
+    {
+      "value": "sr:85b9d6327e6c85fb",
+      "name": "雳涌之径",
+      "category": "侵蚀隧洞",
+      "region": "「云端遗堡」晨昏之眼",
+      "drops": "烈阳惊雷的女武神 恶海逐波的船长",
+      "power": 40
+    },
+    {
+      "value": "sr:57432232391e39cd",
+      "name": "弦歌之径",
+      "category": "侵蚀隧洞",
+      "region": "「浴血战端」悬锋城",
+      "drops": "凯歌祝捷的英豪 哀歌覆国的诗人",
+      "power": 40
+    },
+    {
+      "value": "sr:c7a50e978134a107",
+      "name": "迷识之径",
+      "category": "侵蚀隧洞",
+      "region": "幽囚狱",
+      "drops": "重盾苦旅的司铎 识海迷坠的学者",
+      "power": 40
+    },
+    {
+      "value": "sr:9d46f44513ba72b9",
+      "name": "勇骑之径",
+      "category": "侵蚀隧洞",
+      "region": "匹诺康尼大剧院",
+      "drops": "荡除蠹灾的铁骑 风举云飞的勇烈",
+      "power": 40
+    },
+    {
+      "value": "sr:d6b8d0dcba19f174",
+      "name": "梦潜之径",
+      "category": "侵蚀隧洞",
+      "region": "「白日梦」酒店-梦境",
+      "drops": "死水深潜的先驱 机芯戏梦的钟表匠",
+      "power": 40
+    },
+    {
+      "value": "sr:da488b873086ae4f",
+      "name": "幽冥之径",
+      "category": "侵蚀隧洞",
+      "region": "绥园",
+      "drops": "毁烬焚骨的大公 幽锁深牢的系囚",
+      "power": 40
+    },
+    {
+      "value": "sr:b6bbc43206968948",
+      "name": "药使之径",
+      "category": "侵蚀隧洞",
+      "region": "丹鼎司",
+      "drops": "宝命长存的莳者 骇域漫游的信使",
+      "power": 40,
+      "verified_at": "2026-10-18",
+      "references": [
+        "游戏生存索引实机 OCR：药使之径 / 丹鼎司；修正上游误名，保留历史稳定 ID"
+      ]
+    },
+    {
+      "value": "sr:bfbf425942b0b803",
+      "name": "野焰之径",
+      "category": "侵蚀隧洞",
+      "region": "廻星港",
+      "drops": "熔岩锻铸的火匠 盗匪荒漠的废土客",
+      "power": 40
+    },
+    {
+      "value": "sr:9b73e87dd8cb5956",
+      "name": "圣颂之径",
+      "category": "侵蚀隧洞",
+      "region": "流云渡",
+      "drops": "净庭宗教的圣骑士 激奏雷电的乐队",
+      "power": 40
+    },
+    {
+      "value": "sr:0f9a910b4eaf4ee9",
+      "name": "睿治之径",
+      "category": "侵蚀隧洞",
+      "region": "永冬岭",
+      "drops": "戍卫风雪的铁卫 繁星璀璨的天才",
+      "power": 40
+    },
+    {
+      "value": "sr:4dca80eec9d3f0ec",
+      "name": "漂泊之径",
+      "category": "侵蚀隧洞",
+      "region": "残响回廊",
+      "drops": "云无留迹的过客 野穗伴行的快枪手",
+      "power": 40
+    },
+    {
+      "value": "sr:e764181f214328b1",
+      "name": "迅拳之径",
+      "category": "侵蚀隧洞",
+      "region": "铁卫禁区",
+      "drops": "街头出身的拳王 流星追迹的怪盗",
+      "power": 40
+    },
+    {
+      "value": "sr:93c16782a36504ba",
+      "name": "霜风之径",
+      "category": "侵蚀隧洞",
+      "region": "收容舱段",
+      "drops": "密林卧雪的猎人 晨昏交界的翔鹰",
+      "power": 40
+    },
+    {
+      "name": "密伶之径",
+      "category": "侵蚀隧洞",
+      "region": "生研院",
+      "drops": "戏梦点星的伶人 贪噬禁果的异端",
+      "power": 40,
+      "verified_at": "2026-10-16",
+      "references": [
+        "用户提供的 2026-10-16 游戏截图：关卡名称、区域与单次消耗",
+        "https://wiki.biligame.com/sr/侵蚀隧洞_•_密伶之径"
+      ],
+      "value": "sr:a1a6cc12ebdddce7"
+    }
+  ],
+  "source": {
+    "repository": "https://github.com/OneDragon-Anything/StarRailOneDragon",
+    "revision": "1ffd7e082c38bcdb559d2c0a194191ae21514ef0",
+    "path": "assets/game_data/interastral_peace_guide_data.yml",
+    "sha256": "7ac87537be20a93fc55b9758f1e8cc054fabadac46b104e5c69ac29e827f4be1",
+    "license": "GPL-3.0"
+  },
+  "supplement_source": "starrail-stage-supplements.json"
+}

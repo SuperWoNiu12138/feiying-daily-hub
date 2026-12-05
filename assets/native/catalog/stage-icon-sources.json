@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "zzz_live_version": "3.4",
+  "version_reference": "https://static.nanoka.cc/manifest.json",
+  "version_verified_at": "2026-12-02",
+  "downloads": [
+    {
+      "url": "https://static.nanoka.cc/zzz/3.4/equipment.json",
+      "sha256": "0df1971f6ec6d9424ce1c110426ffa4e91530db31655720d9f1d0f15e34fa7fd",
+      "bytes": 55271
+    },
+    {
+      "url": "https://static.nanoka.cc/zzz/3.4/zh/item.json",
+      "sha256": "e4fb1c59b8ae93da702582d1a60c88715d28ccb685e977589c329bf1dd81da57",
+      "bytes": 1191432
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/index_new/cn/relic_sets.json",
+      "sha256": "67a6e79c2da965410a7d3ed602f733ab16c3d0088ab56d003f2a3d031777f142",
+      "bytes": 27105
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Mar-7th/StarRailRes/dbe8cdfcfb0bf657b9fe1cf92d5537f118ccb487/index_new/cn/items.json",
+      "sha256": "f2d2e23900ed12573acb216dc91bbc9943a7eea7143eeae642ecb8797e80be3d",
+      "bytes": 992554
+    }
+  ],
+  "starrail_shadow_mapping": {
+    "reference": "https://honkai-star-rail.fandom.com/wiki/Stagnant_Shadow",
+    "verified_at": "2026-10-18",
+    "items": {
+      "锋芒之形": "110401",
+      "燔灼之形": "110412",
+      "霜晶之形": "110403",
+      "今宵之形": "110425",
+      "弦音之形": "110427",
+      "鸣雷之形": "110434"
+    },
+    "note": "Specific stage reward identity, not region-only inference. 鸣雷之形 source region is stale; this display mapping does not change navigation."
+  },
+  "guide": {
+    "repository": "https://github.com/OneDragon-Anything/ZenlessZoneZero-OneDragon",
+    "revision": "6c508b543dc0341b80f4d42f494553c726055e9c",
+    "path": "assets/game_data/compendium_data.yml",
+    "sha256": "33a28eb3ffc3b49fc19083a1fbf66873bc88c6ff8aafcc886e3d1fad321096cc",
+    "license": "GPL-3.0"
+  },
+  "imported_at": "2026-12-02"
+}

@@ -1,0 +1,147 @@
+[
+  {
+    "path": "image/sr_guide_operation_briefing.png",
+    "sha256": "cddbf92f796f8b4c549658f6cfc45f7feef1e7246778e78f8d54cc4b62d3b988",
+    "source": "external\\StarRailOneDragon\\assets\\template\\guide\\operation_briefing\\raw.png"
+  },
+  {
+    "path": "image/sr_guide_daily_training.png",
+    "sha256": "d5f7bf5bb84662f9e8281859fb2660d13fbff4d7342a5a95ba22035bdc025ffa",
+    "source": "external\\StarRailOneDragon\\assets\\template\\guide\\daily_training\\raw.png"
+  },
+  {
+    "path": "image/sr_guide_survival_index.png",
+    "sha256": "da3ad3a18083366ac835df39aaf7bd01903440803edfa5510f247b0f3e88ef92",
+    "source": "external\\StarRailOneDragon\\assets\\template\\guide\\survival_index\\raw.png"
+  },
+  {
+    "path": "image/sr_guide_simulated_universe.png",
+    "sha256": "bf6beef1fdf7fbcece77e9f074ab09ab1b486d89c1e9b34b00d886b6e4ed6e51",
+    "source": "external\\StarRailOneDragon\\assets\\template\\guide\\simulated_universe\\raw.png"
+  },
+  {
+    "path": "image/sr_guide_treasures_lightward.png",
+    "sha256": "a64fddbed0cb5aa477e6f2e37b32a6560fff9ee0912b4ae5983ee864490a8ae1",
+    "source": "external\\StarRailOneDragon\\assets\\template\\guide\\treasures_lightward\\raw.png"
+  },
+  {
+    "path": "image/sr_guide_strategic_training.png",
+    "sha256": "1288fe54c3d5cae5b3044cf9b5cf4d3075cc658b899a701da77a1af151faa3f2",
+    "source": "external\\StarRailOneDragon\\assets\\template\\guide\\strategic_training\\raw.png"
+  },
+  {
+    "path": "image/sr_challenge_mission_battle_times_plus.png",
+    "sha256": "36bd63c88d016074e0d528d746f20a8bb756bf61ef5e2f91c490d3709e4b943a",
+    "source": "external\\StarRailOneDragon\\assets\\template\\challenge_mission\\battle_times_plus\\raw.png"
+  },
+  {
+    "path": "image/sr_challenge_mission_battle_times_minus.png",
+    "sha256": "f37c3b0cfe1b0474093ed4e47a44bc7677b26685ed9814ecad380d0fc2d60761",
+    "source": "external\\StarRailOneDragon\\assets\\template\\challenge_mission\\battle_times_minus\\raw.png"
+  },
+  {
+    "path": "image/sr_challenge_mission_battle_times_plus.png",
+    "sha256": "36bd63c88d016074e0d528d746f20a8bb756bf61ef5e2f91c490d3709e4b943a",
+    "source": "external\\StarRailOneDragon\\assets\\template\\challenge_mission\\battle_times_plus\\raw.png"
+  },
+  {
+    "path": "image/sr_challenge_mission_battle_times_minus.png",
+    "sha256": "f37c3b0cfe1b0474093ed4e47a44bc7677b26685ed9814ecad380d0fc2d60761",
+    "source": "external\\StarRailOneDragon\\assets\\template\\challenge_mission\\battle_times_minus\\raw.png"
+  },
+  {
+    "path": "image/sr_challenge_mission_duplicate_character_replaced.png",
+    "sha256": "f28578ad518ed99ed4e4d4a72b2065e91528c58bebc909d28a34c507c23ee0c7",
+    "source": "external\\StarRailOneDragon\\assets\\template\\challenge_mission\\duplicate_character_replaced\\raw.png"
+  },
+  {
+    "path": "image/zzz_normal_world_message.png",
+    "sha256": "8dd4216648e0e717e04bf2b54e9894bb5a51c3aaf0b3fa4bd7baa049545e5bfa",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\normal_world\\message\\raw.png"
+  },
+  {
+    "path": "image/zzz_normal_world_map.png",
+    "sha256": "4019f7bfdc140f8ab88e0225dfbf24d4e0a4ceaa8297dcfc221948a9871c6cc8",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\normal_world\\map\\raw.png"
+  },
+  {
+    "path": "image/zzz_normal_world_compendium.png",
+    "sha256": "be50b97add3fca2378be0839e13feb5aa2a9ed8d4d93e62be39c2716baeb5e95",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\normal_world\\compendium\\raw.png"
+  },
+  {
+    "path": "image/zzz_normal_world_message.png",
+    "sha256": "8dd4216648e0e717e04bf2b54e9894bb5a51c3aaf0b3fa4bd7baa049545e5bfa",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\normal_world\\message\\raw.png"
+  },
+  {
+    "path": "image/zzz_normal_world_compendium.png",
+    "sha256": "be50b97add3fca2378be0839e13feb5aa2a9ed8d4d93e62be39c2716baeb5e95",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\normal_world\\compendium\\raw.png"
+  },
+  {
+    "path": "image/zzz_normal_world_function_menu.png",
+    "sha256": "34af3676f38e32e35013906027b9312dc5e91f012feb4d328245faa727e7aa23",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\normal_world\\function_menu\\raw.png"
+  },
+  {
+    "path": "image/zzz_normal_world_preset_config.png",
+    "sha256": "a4c7ce4b7567bd892820665fd80183a7eb9602953526dae7cc4972405c46d693",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\normal_world\\preset_config\\raw.png"
+  },
+  {
+    "path": "image/zzz_menu_back.png",
+    "sha256": "c89587f7ef61d7d4be2ddc143305bcd2f043d3de773f9f373a57c37576bad96c",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\menu\\back\\raw.png"
+  },
+  {
+    "path": "image/zzz_menu_btn_close.png",
+    "sha256": "a6befa9695e43c320716da30e572769bdbcec2c22371fc421b3af78720a1ea72",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\menu\\btn_close\\raw.png"
+  },
+  {
+    "path": "image/zzz_menu_back.png",
+    "sha256": "c89587f7ef61d7d4be2ddc143305bcd2f043d3de773f9f373a57c37576bad96c",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\menu\\back\\raw.png"
+  },
+  {
+    "path": "image/zzz_menu_dynamic_wallpaper.png",
+    "sha256": "6d36cef916dbf2e9934a29a6c9aef532fe120d3f57e5ea592f96c79119aef1c8",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\menu\\dynamic_wallpaper\\raw.png"
+  },
+  {
+    "path": "image/zzz_menu_btn_close.png",
+    "sha256": "a6befa9695e43c320716da30e572769bdbcec2c22371fc421b3af78720a1ea72",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\menu\\btn_close\\raw.png"
+  },
+  {
+    "path": "image/zzz_menu_back.png",
+    "sha256": "c89587f7ef61d7d4be2ddc143305bcd2f043d3de773f9f373a57c37576bad96c",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\menu\\back\\raw.png"
+  },
+  {
+    "path": "image/zzz_menu_btn_close.png",
+    "sha256": "a6befa9695e43c320716da30e572769bdbcec2c22371fc421b3af78720a1ea72",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\menu\\btn_close\\raw.png"
+  },
+  {
+    "path": "image/zzz_menu_back.png",
+    "sha256": "c89587f7ef61d7d4be2ddc143305bcd2f043d3de773f9f373a57c37576bad96c",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\menu\\back\\raw.png"
+  },
+  {
+    "path": "image/zzz_menu_back.png",
+    "sha256": "c89587f7ef61d7d4be2ddc143305bcd2f043d3de773f9f373a57c37576bad96c",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\menu\\back\\raw.png"
+  },
+  {
+    "path": "image/zzz_compendium_completed.png",
+    "sha256": "1e8ea03d840539959caa967e7a21aee846829c6c870a2f845010581f1ee7cb1d",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\compendium\\completed\\raw.png"
+  },
+  {
+    "path": "image/zzz_compendium_battery.png",
+    "sha256": "d61a0cd7ef3d721658becbfa80732108b037be342f468af710765c9688a6a94e",
+    "source": "external\\ZenlessZoneZero-OneDragon\\assets\\template\\compendium\\battery\\raw.png"
+  }
+]
