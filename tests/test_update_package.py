@@ -34,7 +34,11 @@ threading.Thread(target=server.serve_forever, daemon=True).start()
 end = time.time() + 60
 while time.time() < end:
     if (data / 'desktop.quit').exists():
-        (data / 'desktop.quit').unlink()
+        try:
+            (data / 'desktop.quit').unlink()
+        except PermissionError:  # still being written (CI 2026-12-05); the real client retries the same way
+            time.sleep(.1)
+            continue
         sys.exit(0)
     time.sleep(.1)
 '''
