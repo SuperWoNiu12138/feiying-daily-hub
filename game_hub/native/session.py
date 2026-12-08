@@ -3,6 +3,7 @@ from __future__ import annotations
 import ctypes
 import os
 import re
+import threading
 import time
 from ctypes import wintypes
 from dataclasses import dataclass
@@ -24,6 +25,62 @@ USER_TAKEOVER_SECONDS = 30
 PROGRAM_REGAIN_LIMIT = 5
 # Our own clicks/keys may count as input in GetLastInputInfo; input this close after ours is ours.
 OWN_INPUT_MARGIN = .5
+# A screenshot or recognition this slow is written to read-timings.jsonl with how busy the PC was (2026-12-08: two
+# OCR timeouts after boot could not be told apart from a stuck engine). Only recorded; nothing else changes.
+SLOW_READ_SECONDS = 3
+_TIMING_LOCK = threading.Lock()
+
+
+def timing_stats(values):
+    ordered = sorted(values)
+    return {'count': len(ordered), 'median': round(ordered[len(ordered) // 2], 2),
+            'p95': round(ordered[min(len(ordered) - 1, int(len(ordered) * .95))], 2), 'max': round(ordered[-1], 2)}
+
+
+def process_cpu_times():
+    """{pid: (name, user + kernel time in 100 ns)} of every process from one NtQuerySystemInformation call: psutil
+    opens each process instead, about 5 ms apiece here (2.8 s for 500 processes)."""
+    import struct
+    ntdll = ctypes.WinDLL('ntdll')
+    size = 1 << 20
+    while True:
+        buffer = ctypes.create_string_buffer(size)
+        needed = ctypes.c_ulong()
+        status = ntdll.NtQuerySystemInformation(5, buffer, size, ctypes.byref(needed)) & 0xFFFFFFFF
+        if status == 0xC0000004:  # STATUS_INFO_LENGTH_MISMATCH: the process list grew
+            size = max(size * 2, needed.value + (1 << 16))
+            continue
+        if status:
+            raise OSError(f'NtQuerySystemInformation 0x{status:08X}')
+        break
+    base, raw, times, offset = ctypes.addressof(buffer), buffer.raw, {}, 0
+    while True:  # SYSTEM_PROCESS_INFORMATION, x64 layout
+        following, = struct.unpack_from('<I', raw, offset)
+        user, kernel = struct.unpack_from('<qq', raw, offset + 40)
+        length, = struct.unpack_from('<H', raw, offset + 56)
+        pointer, = struct.unpack_from('<Q', raw, offset + 64)
+        pid, = struct.unpack_from('<Q', raw, offset + 80)
+        if pid and pointer:
+            times[pid] = (raw[pointer - base:pointer - base + length].decode('utf-16-le', 'replace'), user + kernel)
+        if not following:
+            return times
+        offset += following
+
+
+def machine_load(sample_seconds=.5):
+    """How busy the PC is: whole-PC CPU and memory use, and the processes using the most CPU over a short sample
+    (percent of the whole PC)."""
+    psutil.cpu_percent(None)
+    before, start = process_cpu_times(), time.perf_counter()
+    time.sleep(sample_seconds)
+    after, elapsed = process_cpu_times(), time.perf_counter() - start
+    cpu = psutil.cpu_percent(None)
+    capacity = max(elapsed, 1e-3) * 1e7 * (psutil.cpu_count() or 1)
+    busy = sorted(((spent - before[pid][1]) / capacity * 100, name) for pid, (name, spent) in after.items()
+                  if pid in before and before[pid][0] == name)
+    return {'cpu_percent': cpu, 'memory_percent': psutil.virtual_memory().percent,
+            'top_cpu': [{'name': name, 'percent': round(share, 1)} for share, name in reversed(busy[-5:])
+                        if share >= 1]}
 
 
 def last_input_time():
@@ -472,7 +529,8 @@ class Session:
 
     def recognize(self, algorithm, parameters):
         try:
-            result = self.wait(self.tasker.post_recognition(algorithm, parameters, self.image)).get()
+            result = self._timed(algorithm, lambda: self.wait(
+                self.tasker.post_recognition(algorithm, parameters, self.image))).get()
         except Timeout as exc:
             raise Timeout("识别超时") from exc
         return [node.recognition for node in result.nodes if node.recognition] if result else []
@@ -512,7 +570,7 @@ class Session:
             if user32.GetForegroundWindow() != self.hwnd:
                 self._regain()
         try:
-            job = self.wait(self.controller.post_screencap())
+            job = self._timed('screencap', lambda: self.wait(self.controller.post_screencap()))
         except Timeout as exc:
             raise Timeout("截屏超时") from exc
         if not job.succeeded:
@@ -683,7 +741,61 @@ class Session:
                 (self.directory/(name+'.json')).write_text(
                     json.dumps([asdict(w) for w in self.last_words], ensure_ascii=False, indent=2), encoding='utf-8')
 
+    def _timed(self, stage, run):
+        start = time.monotonic()
+        timed_out = False
+        try:
+            return run()
+        except Timeout:
+            timed_out = True
+            raise
+        finally:
+            self._note_timing(stage, time.monotonic() - start, timed_out)
+
+    def _note_timing(self, stage, seconds, timed_out=False):
+        """Every duration is kept for the session's summary; a slow or timed-out one is written to
+        data/native-runs/<run>/read-timings.jsonl (exported with diagnostics) with the PC's load, sampled on a
+        separate thread so the run is not held up."""
+        try:
+            self.__dict__.setdefault('_read_times', {}).setdefault(stage, []).append(seconds)
+            if (seconds >= SLOW_READ_SECONDS or timed_out) and getattr(self, 'directory', None) is not None:
+                from datetime import datetime
+                record = {'at': datetime.now().isoformat(timespec='seconds'), 'stage': stage,
+                          'seconds': round(seconds, 2), 'timed_out': timed_out}
+                self._sampler = threading.Thread(target=self._write_with_load, args=(record,), daemon=True)
+                self._sampler.start()
+        except Exception:
+            pass
+
+    def _write_with_load(self, record):
+        try:
+            record.update(machine_load())
+        except Exception:
+            record['load'] = '未能读取'
+        try:
+            self._write_timing(record)
+        except Exception:
+            pass
+
+    def _write_timing(self, record):
+        import json
+        from datetime import datetime
+        with _TIMING_LOCK, open(self.directory / 'read-timings.jsonl', 'a', encoding='utf-8') as sink:
+            sink.write(json.dumps({'at': datetime.now().isoformat(timespec='seconds'), **record},
+                                  ensure_ascii=False) + '\n')
+
+    def write_timing_summary(self):
+        """Count, median, 95th percentile and maximum seconds per stage, once per session."""
+        times = self.__dict__.pop('_read_times', None)
+        if not times:
+            return
+        try:
+            self._write_timing({'summary': {stage: timing_stats(values) for stage, values in times.items()}})
+        except Exception:
+            pass
+
     def close(self):
+        self.write_timing_summary()
         self.release_left()
         if hasattr(self, "tasker"):
             job = self.tasker.post_stop()

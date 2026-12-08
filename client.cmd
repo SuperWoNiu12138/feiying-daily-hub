@@ -10,8 +10,8 @@ if errorlevel 1 goto start
 schtasks /run /tn "%TASK%" >nul
 exit /b
 :start
-if exist "%~dp0desktop\GameDailyHub-v1.0.107\GameDailyHub.exe" (
-  start "" "%~dp0desktop\GameDailyHub-v1.0.107\GameDailyHub.exe" %*
+if exist "%~dp0desktop\GameDailyHub-v1.0.109\GameDailyHub.exe" (
+  start "" "%~dp0desktop\GameDailyHub-v1.0.109\GameDailyHub.exe" %*
 ) else (
   start "" "%~dp0.venv\Scripts\pythonw.exe" "%~dp0desktop_entry.py" %*
 )

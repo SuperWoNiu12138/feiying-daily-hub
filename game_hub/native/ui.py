@@ -263,8 +263,9 @@ class UI:
             streak, unknown_since = unknown_since, None   # any recognized or handled screen restarts the wait
             self.read()
             if self.game=='zzz':
-                from .zzz_daily import dismiss_auto_dismantle_notice, retry_network_error
-                if retry_network_error(self) or dismiss_auto_dismantle_notice(self) or self.decline_pass_gift():
+                from .zzz_daily import dismiss_auto_dismantle_notice, dismiss_overflow_notice, retry_network_error
+                if (retry_network_error(self) or dismiss_auto_dismantle_notice(self) or dismiss_overflow_notice(self)
+                        or self.decline_pass_gift()):
                     continue
             # UID is present on login rewards and loading screens too. It is
             # not proof that the world/menu can be operated.
@@ -422,8 +423,9 @@ class UI:
             if self.login_reward():
                 continue
             if self.game=='zzz':
-                from .zzz_daily import dismiss_auto_dismantle_notice, retry_network_error
-                if retry_network_error(self) or dismiss_auto_dismantle_notice(self) or self.decline_pass_gift():
+                from .zzz_daily import dismiss_auto_dismantle_notice, dismiss_overflow_notice, retry_network_error
+                if (retry_network_error(self) or dismiss_auto_dismantle_notice(self) or dismiss_overflow_notice(self)
+                        or self.decline_pass_gift()):
                     continue
                 leave=self.zzz_leftover_settlement()
                 if leave is None:

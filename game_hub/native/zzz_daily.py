@@ -49,6 +49,30 @@ def dismiss_auto_dismantle_notice(ui):
     return True
 
 
+def overflow_notice(ui):
+    """The 确定 button of the game's "部分物品溢出，请清理背包后再领取" notice (inventory full), else None.
+
+    OCR reads its line whole or in two parts (2026-12-08 run 4cf50176: e-mail 全部领取 with a full inventory)."""
+    from .ui import inside
+    line=''.join(re.sub(r'\s+','',w.text) for w in sorted(ui.words,key=lambda w:w.box[0])
+                 if w.score>=.9 and inside(w,(700,490,1220,550)))
+    buttons=ui.targets('确定',(900,590,1060,660))
+    if '物品溢出' in line and '清理背包' in line and len(buttons)==1 and ui.sure(buttons[0]):
+        return buttons[0]
+    return None
+
+
+def dismiss_overflow_notice(ui):
+    """Acknowledge the inventory-full notice; it claims, spends and discards nothing."""
+    button=overflow_notice(ui)
+    if button is None:
+        return False
+    ui.s.evidence('zzz-overflow-notice')
+    ui.s.click(button)
+    ui.log('已确认“部分物品溢出，请清理背包后再领取”提示，未处理任何物品')
+    return True
+
+
 NETWORK_RETRY_LIMIT = 6
 
 # Mean grey a street frame must reach before F is sent. Arrival fades in from black, and its names and F prompt can
@@ -950,7 +974,9 @@ class ZZZDailies:
                 return '点击全部领取后没有出现附件奖励，按没有可领取附件处理；未删除邮件'
         else:
             self.u.click('全部领取',(50,980,350,1060))
-            self.u.wait(self.reward,'邮件附件奖励')
+            self.u.wait(lambda:self.reward() or overflow_notice(self.u) is not None,'邮件附件奖励')
+            if overflow_notice(self.u) is not None:
+                return self.email_overflow()
         self.s.evidence('zzz-email-claimed-reward')
         try:
             self.close_reward()
@@ -961,6 +987,15 @@ class ZZZDailies:
             return message
         self.s.evidence('zzz-email-after-claim')
         return '已确认邮件附件奖励并返回邮件列表；未删除、取消收藏或修改邮件'
+
+    def email_overflow(self):
+        """Inventory full: close the notice and any reward for what did fit, back to the list, then report it."""
+        dismiss_overflow_notice(self.u)
+        if self.u.observe(self.reward,attempts=4):
+            self.close_reward()
+        self.u.wait(lambda:bool(self.u.targets('邮件',(100,0,400,120))),'溢出提示后邮件列表')
+        self.s.evidence('zzz-email-overflow-list')
+        raise Attention('背包已满，部分邮件附件未领取；清理背包后再领取')
 
     def email_claim_state(self,word):
         """(True enabled | False grey disabled | None unclear, measured values for the log)."""
