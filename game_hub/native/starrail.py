@@ -3,7 +3,8 @@ import re
 
 from . import pass_season
 from .colour import hue_share
-from .session import Attention
+from .session import Attention, WindowTaken
+from .ui import inside
 from .stages import confirmed_challenge, stage_target
 from .navigation import Navigation
 
@@ -16,6 +17,9 @@ MAIL_EMPTY = '.*(?:暂无邮件|没有邮件|没有新邮件|暂无新邮件|暂
 TRAINING_DONE = '.*(?:今日奖励已全部领取|今日实训已完成).*'
 # Task card buttons of unfinished trainings (friend's 2026-11-12 frame: 前往 (406,810), 进行中 (712,806)).
 TRAINING_OPEN_RECT = (250,770,1750,870)
+# The 「使用1次「万能合成机」」 card text (2026-12-05 frame: (1306,480); the user's 2026-12-08 screenshot: (639,496)).
+SYNTH_CARD = '使用1次.?万能合成.*'
+SYNTH_CARD_RECT = (250,450,1750,580)
 
 
 class TrainingNotFull(Attention):
@@ -225,11 +229,94 @@ class StarRail:
                 self.s.click(max(gifts, key=lambda w:w.box[0]))
                 continue
             # Same read: page anchor confirmed above, nothing claimable, fewer than five rewards completed.
+            if not getattr(self, '_synth_tried', False) and self.synthesis_open():
+                # User 2026-12-08: 铁那边 加一个合成任意东西吧. Tried once per run, whatever the outcome.
+                self._synth_tried = True
+                try:
+                    self.u.log(self.synthesize())
+                except WindowTaken:
+                    raise
+                except Attention as exc:
+                    # Not synthesized (or not verified): the training stays short and is reported as such.
+                    self.s.evidence('sr-synth-not-done')
+                    self.u.log('万能合成机未完成：' + str(exc))
+                self.enter('daily')
+                continue
             if self.u.targets('前往|进行中', TRAINING_OPEN_RECT):
                 self.s.evidence('daily-not-full')
                 raise TrainingNotFull('每日实训活跃度未满；已领取可领取的奖励')
             raise Attention('每日实训活跃度未满，或奖励状态尚无法确认；未报告日常完成')
         raise Attention('每日实训领取超过预期次数')
+
+    def synthesis_open(self):
+        """The 万能合成机 training card with its own 前往 button below it."""
+        cards = self.u.targets(SYNTH_CARD, SYNTH_CARD_RECT)
+        if len(cards) != 1:
+            return False
+        x = cards[0].box[0]
+        return any(x - 40 <= b.box[0] + b.box[2] / 2 <= x + 320 for b in self.u.targets('前往', TRAINING_OPEN_RECT))
+
+    # 万能合成机 消耗品合成 page, confirmation and result (the user's 2026-12-08 screenshots, 2000x1125 scaled to 1920).
+    def synth_page(self):
+        return (len(self.u.targets('消耗品合成', (60, 40, 420, 120))) == 1 and
+                len(self.u.targets('所需材料', (1050, 555, 1350, 610))) == 1)
+
+    def _line(self, rect, score=.8):
+        words = [w for w in self.u.words if inside(w, rect) and w.score >= score]
+        return ''.join(re.sub(r'\s+', '', w.text) for w in sorted(words, key=lambda w: w.box[0]))
+
+    def synth_item(self):
+        return self._line((1000, 150, 1750, 225)) or None
+
+    def synth_held(self):
+        match = re.search(r'当前持有[:：]?(\d+)', self._line((700, 480, 1000, 550)))
+        return int(match.group(1)) if match else None
+
+    def synth_confirm(self):
+        return (len(self.u.targets('确认合成', (850, 350, 1100, 420))) == 1 and
+                len(self.u.targets('确认', (1100, 670, 1300, 730))) == 1)
+
+    def synth_amount(self):
+        """The quantity in the confirmation line (「…合成一瞬间的幸福 x 1吗？」), or None when it is not read."""
+        match = re.search(r'[xX×](\d+)吗', self._line((650, 585, 1260, 645)))
+        return int(match.group(1)) if match else None
+
+    def synthesize(self):
+        """One of the consumable the 万能合成机 shows selected, from the phone menu's 合成 (user 2026-12-08: 这一步没有
+        那么危险 可以不用查的那么严格). Only a quantity read as other than 1, on the page or in the confirmation,
+        stops it; the item name and held count are logged when read."""
+        self.phone()
+        entries = self.u.navigation_targets('合成', (1250, 300, 1810, 1000))
+        if len(entries) != 1:
+            raise Attention('手机菜单中没有唯一的「合成」入口，未合成')
+        self.s.click(entries[0])
+        self.u.wait(self.synth_page, '万能合成机消耗品合成页')
+        self.s.evidence('sr-synth-page')
+        name, held = self.synth_item(), self.synth_held()
+        count = re.search(r'合成数量[:：]?(\d+)', self._line((1050, 820, 1300, 870)))
+        if count and count.group(1) != '1':
+            raise Attention(f'合成数量是{count.group(1)}，未合成')
+        button = self.u.targets('合成', (1000, 950, 1380, 1020))
+        if len(button) != 1:
+            raise Attention('没有找到唯一的「合成」按钮，未合成')
+        self.s.click(button[0])
+        self.u.wait(self.synth_confirm, '确认合成', timeout=10)
+        self.s.evidence('sr-synth-confirm')
+        amount = self.synth_amount()
+        if amount not in (None, 1):
+            self.u.click('取消', (650, 670, 950, 730))
+            raise Attention(f'确认框里的数量是{amount}，已取消')
+        self.u.click('确认', (1100, 670, 1300, 730))
+        self.u.wait(lambda: self.u.targets('获得物品', (850, 140, 1100, 200)), '获得物品')
+        self.s.evidence('sr-synth-reward')
+        self.u.reward_popup()
+        self.u.wait(self.synth_page, '合成后返回合成页')
+        after = self.synth_held()
+        self.s.evidence('sr-synth-done')
+        self.s.key(0x1B)
+        self.u.wait(self.phone_open, '返回手机菜单')
+        held_note = f'（持有 {held}→{after}）' if held is not None and after is not None else ''
+        return f'已用万能合成机合成{name or "选中的消耗品"} x1{held_note}'
 
     def battle_pass(self):
         self.enter('pass')

@@ -38,10 +38,15 @@ def training(words, monkeypatch):
 
 def test_open_task_cards_mean_not_full_after_claiming(monkeypatch):
     operations, session = training(daily_words(), monkeypatch)
+    # This frame's open cards include 「使用1次「万能合成机」」: tried once (here it cannot finish), then reported.
+    tried = []
+    monkeypatch.setattr(StarRail, 'synthesize', lambda self: tried.append(1) or (_ for _ in ()).throw(Attention('未合成')))
     with pytest.raises(TrainingNotFull, match='活跃度未满'):
         operations.daily()
+    assert tried == [1]
     session.click.assert_not_called()
     session.evidence.assert_any_call('daily-not-full')
+    session.evidence.assert_any_call('sr-synth-not-done')
 
 
 def test_without_open_task_cards_the_state_stays_unknown(monkeypatch):

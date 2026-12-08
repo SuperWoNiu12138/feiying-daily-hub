@@ -399,7 +399,7 @@ class ZZZDailies:
             return '已核对咖啡日常进度1/1，此前已饮用；本次未购买或重复操作'
         self.u.wait(self.u.world,'咖啡目的地街区',timeout=45)
         self.s.evidence('zzz-coffee-destination')
-        self.interact('汀曼大师',(800,100,1150,300),label_rect=(880,198,964,224))
+        self.meet_tin_master()
         self.u.wait(lambda:bool(self.u.targets('点单') or
                                self.u.targets('汀曼大师',(750,750,1200,920))),
                     '咖啡点单或店员对话')
@@ -408,6 +408,51 @@ class ZZZDailies:
 
     def coffee_dialog(self):
         return len(self.u.targets('汀曼大师',(750,750,1200,920)))==1
+
+    def talk_to_tin_master(self):
+        self.interact('汀曼大师',(800,100,1150,300),label_rect=(880,198,964,224))
+
+    def meet_tin_master(self):
+        """F to 汀曼大师; when the counter is positively empty, take the map's 快捷导航 to 片刻闲 once and try there
+        (friend 2026-12-08: a character's story (挽昼's affection quest) keeps him away from the shop the guide
+        leads to; 六分街's still serves; 2026-12-05 runs c9bc509a and 2331e2d0 stopped at that empty counter)."""
+        try:
+            return self.talk_to_tin_master()
+        except Attention as exc:
+            if not self.u.observe(self.coffee_counter_empty,attempts=4,stable_reads=3):
+                raise
+            first=str(exc)
+        self.s.evidence('zzz-coffee-counter-empty')
+        self.u.log(first+'；柜台后没有人，改用地图快捷导航前往片刻闲')
+        self.coffee_via_map()
+        try:
+            self.talk_to_tin_master()
+        except Attention as exc:
+            raise Attention('地图快捷导航的片刻闲：'+str(exc)) from exc
+
+    # The tea board behind the counter, in view on arrival with or without 汀曼大师 in front of it.
+    COFFEE_BOARD=(('Herbal ?Tea',(740,190,880,310)),('Black ?Tea',(740,190,880,310)),('TEA ?FIRST[.。]?',(740,190,880,310)))
+
+    def coffee_counter_empty(self):
+        """The shop's own board, a lit street view and no part of 汀曼大师's name above the counter or in his
+        calibrated label field."""
+        from .ui import inside
+        board=sum(len(self.u.targets(pattern,rect))==1 for pattern,rect in self.COFFEE_BOARD)
+        if board<2 or not self.u.world() or not lit(getattr(self.s,'image',None)):
+            return False
+        name=lambda w:re.search('[汀曼]|大师|Tin ?Master$',re.sub(r'\s+',' ',w.text).strip())
+        if any(name(w) for w in self.u.words if w.score>=.5 and inside(w,(700,60,1250,340))):
+            return False
+        return not any(name(w) for w in self.s.ocr_region((860,190,990,232)) if w.score>=.5)
+
+    def coffee_via_map(self):
+        self.open_map_shortcuts('片刻闲')
+        self.s.evidence('zzz-coffee-map-shortcuts')
+        choices=self.u.targets('片刻闲',(650,1000,970,1080))
+        if len(choices)!=1 or not self.u.sure(choices[0]):
+            raise Attention('快捷导航中没有唯一的「片刻闲」，未传送')
+        self.map_teleport(choices[0],'片刻闲')
+        self.s.evidence('zzz-coffee-map-destination')
 
     def coffee_menu(self):
         # The "不喝了" row is often OCR'd with a stray leading mark and a low score,
@@ -561,27 +606,33 @@ class ZZZDailies:
             ('取消',(700,580,980,680)),('确认',(1000,580,1300,680)))]
         return all(len(words)==1 and self.u.sure(words[0]) for words in anchors)
 
-    def shop_via_map(self):
+    def open_map_shortcuts(self,target):
         if not self.map_page() and not self.shortcuts_page():
             self.u.back_world()
-            if not self.u.world():raise Attention('未确认街区，未打开经营导航地图')
+            if not self.u.world():raise Attention('未确认街区，未打开地图前往'+target)
             self.s.key(0x4D)
             self.u.wait(self.map_page,'非战斗快捷导航地图')
         if not self.shortcuts_page():
             self.u.click('快捷导航',(1450,0,1690,100))
             self.u.wait(self.shortcuts_page,'地图快捷导航日常入口')
+
+    def map_teleport(self,choice,target):
+        self.s.click(choice)
+        self.u.wait(lambda:self.u.world() or self.shop_teleport_dialog(),'已选'+target+'目标的传送确认',timeout=10)
+        if self.shop_teleport_dialog():
+            self.s.evidence('zzz-map-teleport-confirm')
+            self.u.click('确认',(1000,580,1300,680))
+        self.u.wait(self.u.world,target+'传送后街区',timeout=60)
+
+    def shop_via_map(self):
+        self.open_map_shortcuts('录像店')
         self.s.evidence('zzz-shop-map-shortcuts')
         choices=self.u.targets('录像店营业点',(980,1000,1280,1080))
         if not choices and self.shortcuts_grid():
             choices=self.u.targets('录像店',(1100,840,1280,925))
         if len(choices)!=1 or not self.u.sure(choices[0]):
             raise Attention('录像店快捷导航目标不唯一，未传送')
-        self.s.click(choices[0])
-        self.u.wait(lambda:self.u.world() or self.shop_teleport_dialog(),'已选录像店目标的传送确认',timeout=10)
-        if self.shop_teleport_dialog():
-            self.s.evidence('zzz-shop-bound-teleport-confirm')
-            self.u.click('确认',(1000,580,1300,680))
-        self.u.wait(self.u.world,'录像店营业点传送后街区',timeout=60)
+        self.map_teleport(choices[0],'录像店营业点')
         self.s.evidence('zzz-shop-direct-destination')
         self.open_shop_dialog()
         return self.open_shop() if self.shop_dialog() else self.manage_shop()
