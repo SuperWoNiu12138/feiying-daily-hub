@@ -203,6 +203,14 @@ class UI:
                     self.s.sleep(.4)
                     continue
             value = predicate()
+            if not value and self.game == 'zzz' and notice_closed < 3:
+                # After the awaited screen: a step waiting for its own reward window still sees it first.
+                from .zzz_daily import dismiss_event_reward
+                if dismiss_event_reward(self):
+                    notice_closed += 1
+                    consecutive = 0
+                    self.s.sleep(.4)
+                    continue
             consecutive = consecutive + 1 if value else 0
             if consecutive >= stable_reads:
                 return value
@@ -263,8 +271,9 @@ class UI:
             streak, unknown_since = unknown_since, None   # any recognized or handled screen restarts the wait
             self.read()
             if self.game=='zzz':
-                from .zzz_daily import dismiss_auto_dismantle_notice, dismiss_overflow_notice, retry_network_error
+                from .zzz_daily import dismiss_auto_dismantle_notice, dismiss_event_reward, dismiss_overflow_notice, retry_network_error
                 if (retry_network_error(self) or dismiss_auto_dismantle_notice(self) or dismiss_overflow_notice(self)
+                        or dismiss_event_reward(self)
                         or self.decline_pass_gift()):
                     continue
             # UID is present on login rewards and loading screens too. It is
@@ -423,8 +432,9 @@ class UI:
             if self.login_reward():
                 continue
             if self.game=='zzz':
-                from .zzz_daily import dismiss_auto_dismantle_notice, dismiss_overflow_notice, retry_network_error
+                from .zzz_daily import dismiss_auto_dismantle_notice, dismiss_event_reward, dismiss_overflow_notice, retry_network_error
                 if (retry_network_error(self) or dismiss_auto_dismantle_notice(self) or dismiss_overflow_notice(self)
+                        or dismiss_event_reward(self)
                         or self.decline_pass_gift()):
                     continue
                 leave=self.zzz_leftover_settlement()

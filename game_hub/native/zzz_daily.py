@@ -62,6 +62,27 @@ def overflow_notice(ui):
     return None
 
 
+def event_reward_popup(ui):
+    """An event item's 获得 popup with 前往 and 确认 (2026-12-17 run b71d3618: 「获得 心意卡」 over the 区域巡防 entry
+    page after spending power during a power event; the next six items could not get past it): its 确认, or None."""
+    anchors=[ui.targets(pattern,rect) for pattern,rect in (
+        ('获得',(860,385,1060,455)),('前往',(690,690,950,770)),('确认',(1000,690,1260,770)))]
+    if all(len(words)==1 and ui.sure(words[0]) for words in anchors):
+        return anchors[2][0]
+    return None
+
+
+def dismiss_event_reward(ui):
+    """Close that popup with 确认 (never 前往); the item is already in the bag."""
+    button=event_reward_popup(ui)
+    if button is None:
+        return False
+    ui.s.evidence('zzz-event-reward-popup')
+    ui.s.click(button)
+    ui.log('已点确认关闭活动道具“获得”提示，未点前往')
+    return True
+
+
 def dismiss_overflow_notice(ui):
     """Acknowledge the inventory-full notice; it claims, spends and discards nothing."""
     button=overflow_notice(ui)
