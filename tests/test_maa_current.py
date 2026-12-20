@@ -428,7 +428,7 @@ def test_permission_helper_rechecks_cancelled_run_without_opening_maa(current,mo
     assert exc.value.code==1
 
 
-def maa_self_update(current, monkeypatch, change_options=False, add_option=False, endpoints=None, retire=None):
+def maa_self_update(current, monkeypatch, change_options=False, add_option=False, endpoints=None, retire=None, add_global=False):
     """MaaEnd opens, updates itself to a new version and restarts before the platform presses Start."""
     hub, path, fake = current
     hub.submit('endfield:current', 'self-update'); run = hub.store.claim()
@@ -437,9 +437,11 @@ def maa_self_update(current, monkeypatch, change_options=False, add_option=False
     monkeypatch.setattr('game_hub.maa_current.tool_processes', lambda _: [])
     monkeypatch.setattr('game_hub.catalog.Catalog.open_gui', lambda _: calls.append('open'))
     monkeypatch.setattr('game_hub.maa_current.time.sleep', lambda _: None)
-    def updated(tail, find, stopping, log):
+    def updated(tail, find, stopping, log, upgraded):
+        assert upgraded() is False
         interface = hub.catalog.root / 'interface.json'
         data = json.loads(interface.read_text()); data['version'] = 'v9.9.9'; interface.write_text(json.dumps(data))
+        assert upgraded() is True
         if change_options:
             config = json.loads(path.read_text()); config['instances'][0]['note'] = 'migrated'; path.write_text(json.dumps(config))
         if add_option:
@@ -450,6 +452,10 @@ def maa_self_update(current, monkeypatch, change_options=False, add_option=False
             tasks[1]['optionValues'] = {}
             if add_option == 'and-change':
                 tasks[0]['optionValues']['medicine'] = True
+            path.write_text(json.dumps(config))
+        if add_global:
+            config = json.loads(path.read_text()); config.setdefault('globalOptionValues', {})
+            config['globalOptionValues'] = {**(config['globalOptionValues'] or {}), 'KeymapMove': {'type': 'input', 'values': {}}}
             path.write_text(json.dumps(config))
         if retire:
             # What MXU did on 2026-11-19 for TrialOfSwordmancyRecoverBeforeBattle: the new version replaced the
@@ -488,6 +494,13 @@ def test_maa_update_that_only_added_new_option_defaults_still_starts(current, mo
     assert hub.store.run(run['id'], internal=True)['snapshot']['fingerprint'] == hub.catalog.fingerprint('daily')
     messages = [event['message'] for event in hub.store.events(run['id'])]
     assert any('新增选项' in message and 'DailyRewards' in message and 'area' in message for message in messages)
+
+
+def test_maa_update_that_only_added_a_global_option_still_starts(current, monkeypatch):
+    hub, run, adapter, calls = maa_self_update(current, monkeypatch, add_global=True)
+    assert adapter.execute(run, lambda: False)[0] == 'succeeded'
+    assert calls == ['open', 'updated', 'start']
+    assert any('全局选项.KeymapMove' in e['message'] for e in hub.store.events(run['id'], 0, 200))
 
 
 def test_maa_update_that_changed_a_saved_choice_never_starts(current, monkeypatch):
@@ -634,11 +647,11 @@ class Tail:
     def read(self): return self.chunks.pop(0) if self.chunks else ''
 
 
-def run_wait(tail, find=lambda: None, stopping=lambda: False):
+def run_wait(tail, find=lambda: None, stopping=lambda: False, upgraded=lambda: False):
     from game_hub.maa_update import wait_for_update
     clock, logs = [0], []
     result = wait_for_update(tail, find, stopping, lambda message, level='info': logs.append(message),
-                             clock=lambda: clock[0], sleep=lambda seconds: clock.__setitem__(0, clock[0] + seconds))
+                             upgraded, clock=lambda: clock[0], sleep=lambda seconds: clock.__setitem__(0, clock[0] + seconds))
     return result, clock[0], logs
 
 
@@ -663,6 +676,21 @@ def test_wait_for_update_waits_for_install_and_the_restarted_service():
     assert result is True and any('自动更新' in m for m in logs) and logs[-1] == 'MaaEnd 已更新并重启'
     # The old process keeps serving during the download; only a restart after the install counts.
     assert waited >= 6
+
+
+@pytest.mark.parametrize('line', [
+    '[2026-12-20][08:22:26][INFO][mxu_lib::commands::update] 全量更新成功\n',     # the wording since 2026-12-17
+    '[2026-12-20][08:22:26][INFO][mxu_lib::commands::update] 增量更新成功\n'])
+def test_wait_for_update_knows_the_new_success_wording(line):
+    result, waited, logs = run_wait(Tail(FOUND, DOWNLOAD, '', line), find=lambda: 'http://127.0.0.1:12702')
+    assert result is True and waited < 10 and logs[-1] == 'MaaEnd 已更新并重启'
+
+
+def test_wait_for_update_counts_a_new_version_on_disk_whatever_maaend_logs():
+    disk, served = iter([False, False, True]), iter([None, None, 'http://127.0.0.1:12702'])
+    result, waited, _ = run_wait(Tail(FOUND, DOWNLOAD, 'some other wording\n'), find=lambda: next(served),
+                                 upgraded=lambda: next(disk))
+    assert result is True and waited < 10
 
 
 def test_wait_for_update_gives_up_on_failed_or_missing_downloads_and_stops_when_stuck():

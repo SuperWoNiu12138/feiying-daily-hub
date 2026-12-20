@@ -19,7 +19,8 @@ NO_UPDATE = re.compile(r'更新检查完成[^\n]*有更新=false|自动检查更
 HAS_UPDATE = re.compile(r'更新检查完成[^\n]*有更新=true|检测到待安装更新')
 DOWNLOADING = re.compile(r'commands::download\] download_file:|检测到待安装更新')
 DOWNLOAD_FAILED = re.compile(r'更新下载失败|更新下载出错')
-INSTALLED = re.compile(r'apply_(full|incremental)_update success|fallback_update success')
+# The second form since 2026-12-17's MaaEnd (MXU update.rs: "{kind}成功"); four runs waited 20 minutes for the first.
+INSTALLED = re.compile(r'apply_(full|incremental)_update success|fallback_update success|(全量|增量)更新成功')
 
 
 class LogTail:
@@ -55,6 +56,24 @@ class LogTail:
         return ''.join(text)
 
 
+def trim_new_globals(before, trimmed, declared, added, retired):
+    """The same for the global options (2026-12-14/15: a new version added KeymapMove there)."""
+    known, values = before.get('globalOptionValues') or {}, trimmed.get('globalOptionValues')
+    if not isinstance(known, dict) or not isinstance(values or {}, dict):
+        return
+    gone = [key for key in known if declared and key not in declared and key not in (values or {})]
+    if gone and values is None:
+        values = trimmed['globalOptionValues'] = {}
+    for key in gone:
+        retired.append(('全局选项', key))
+        values[key] = copy.deepcopy(known[key])
+    for key in [key for key in values or {} if key not in known]:
+        added.append(('全局选项', key))
+        del values[key]
+    if not values and 'globalOptionValues' in trimmed and before.get('globalOptionValues') is None:
+        trimmed['globalOptionValues'] = None
+
+
 def without_new_options(before, after, instance_id, declared=None):
     """`after` as the user's choices would read without what MaaEnd changed by itself on loading its new version,
     with the (task, option) pairs it added and those it retired.
@@ -65,9 +84,10 @@ def without_new_options(before, after, instance_id, declared=None):
     could not be read: nothing counts as retired). A choice that changed, or disappeared while its option is still
     declared, still fails the options fingerprint."""
     trimmed = copy.deepcopy(after)
+    added, retired = [], []
+    trim_new_globals(before, trimmed, declared, added, retired)
     old = next((item for item in before.get('instances', []) if item.get('id') == instance_id), None)
     new = next((item for item in trimmed.get('instances', []) if item.get('id') == instance_id), None)
-    added, retired = [], []
     if old is None or new is None:
         return trimmed, added, retired
     previous = {task.get('id'): task for task in old.get('tasks', [])}
@@ -151,11 +171,12 @@ def changed_settings(before, after):
     return found
 
 
-def wait_for_update(tail, find, stopping, log, *, clock=None, sleep=None):
+def wait_for_update(tail, find, stopping, log, upgraded=lambda: False, *, clock=None, sleep=None):
     """Return True once a MaaEnd that updated itself serves again, False when there was no update to wait for.
 
     `find` returns the endpoint serving the selected instance with the files now on disk, or None; during the
-    restart the old process still serves the old version, so it does not count."""
+    restart the old process still serves the old version, so it does not count. `upgraded` tells whether the version
+    on disk is no longer the one MaaEnd was opened with, which counts as installed whatever MaaEnd logs."""
     clock, sleep = clock or time.monotonic, sleep or time.sleep
     started = clock()
     seen = ''
@@ -172,7 +193,7 @@ def wait_for_update(tail, find, stopping, log, *, clock=None, sleep=None):
             elif NO_UPDATE.search(seen) or clock() - started > CHECK_WAIT:
                 return False
         if state == 'update':
-            if INSTALLED.search(seen):
+            if INSTALLED.search(seen) or upgraded():
                 state = 'restart'
                 log('MaaEnd 更新已安装，等待它重启')
             elif DOWNLOAD_FAILED.search(seen):

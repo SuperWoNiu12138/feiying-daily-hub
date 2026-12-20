@@ -181,7 +181,12 @@ class CurrentMaaAdapter:
                 # task options and postactions when its Start button is invoked.
                 self.store.event(run['id'], '正在打开 MaaEnd，等待界面与本机服务就绪；不会重复启动')
                 tail = LogTail(catalog.root)
-                before, _ = catalog.load()
+                before, opened = catalog.load()
+                def upgraded():
+                    try:
+                        return catalog.load()[1].get('version') != opened.get('version')
+                    except (ValueError, OSError):  # the installer is replacing the files
+                        return False
                 catalog.open_gui()
                 deadline = time.monotonic()+120
                 while not endpoint and time.monotonic()<deadline:
@@ -191,7 +196,8 @@ class CurrentMaaAdapter:
                 if not endpoint: return 'needs_attention', 'MaaEnd 启动后未能连接本机服务，未点击开始'
                 try:
                     updated = wait_for_update(tail, mxu.find, stopping,
-                                              lambda message, level='info': self.store.event(run['id'], message, level))
+                                              lambda message, level='info': self.store.event(run['id'], message, level),
+                                              upgraded)
                 except Cancelled:
                     return 'cancelled', '已取消，未点击 MaaEnd 开始'
                 except ValueError as exc:
@@ -216,7 +222,7 @@ class CurrentMaaAdapter:
                         return 'needs_attention', redact('MaaEnd 更新后当前实例的任务设置有变化' + where
                                                          + '；请在 MaaEnd 中核对后重新开始；未点击开始')
                     if added:
-                        self.store.event(run['id'], 'MaaEnd 新版本为已选任务新增选项并使用它自己的默认值：'
+                        self.store.event(run['id'], 'MaaEnd 新版本新增选项并使用它自己的默认值：'
                                          + '、'.join(f'{task}.{key}' for task, key in added) + '；你原有的选择未变，继续')
                     if retired:
                         self.store.event(run['id'], 'MaaEnd 新版本已删除选项并丢弃其保存值：'
