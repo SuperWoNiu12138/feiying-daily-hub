@@ -357,7 +357,7 @@ class StarRail:
                 if tab=='任务' and self.u.targets('领取',(1500,300,1870,850)):
                     raise Attention('勋礼任务仍有领取按钮，但一键入口未可靠确认，未报告完成')
                 known_done=(bool(self.u.targets('追踪|已领取|已完成|暂无任务',(400,300,1900,850))) if tab=='任务' else
-                            bool(self.u.text('解锁无名客的荣勋|解锁无名客的荣耀|已全部领取',(1300,800,1920,1080))))
+                            bool(self.u.text('(?:解锁|查看)无名客的(?:荣勋|荣耀)|已全部领取',(1300,800,1920,1080))))
                 if self.u.text(tab,(0,50,400,130)) and known_done:
                     break
                 raise Attention('无名勋礼领奖后画面无法确认')
