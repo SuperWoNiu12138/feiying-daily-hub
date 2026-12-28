@@ -258,7 +258,38 @@ class UI:
     def startup_loading(self):
         """A startup screen that is still loading: not unknown, so it neither starts the wait nor gets an Esc."""
         sure = {re.sub(r'\s+', '', w.text) for w in self.words if w.score >= .9}
+        if self.game == 'starrail':
+            # Entering the world: the client version followed by the UID in one line, above a progress bar.
+            return any(re.fullmatch(r'CNPR[O0]DWin.*UID[:：]?\d+', text) for text in sure)
         return self.game == 'zzz' and bool(sure & self.ZZZ_LOADING_LABELS)
+
+    STARTUP_BATTLE_WAITS = 240   # of at least 2 seconds each, per run
+
+    def startup_battle(self):
+        """A battle that is already running when the run starts: enemies attack a character left standing next to them
+        (2026-12-27 run df817d82: every item failed on it for 14 minutes). Turn the game's own auto battle on and wait
+        it out; it costs nothing. True while it lasts."""
+        if self.game != 'starrail' or getattr(self.s, 'readonly', False) or getattr(self.s, 'image', None) is None:
+            return False
+        from .battle import AutoBattle, auto_state
+        resume = self.targets('继续战斗', (1430, 930, 1830, 1030))
+        if len(resume) == 1 and self.targets('战斗暂停', (80, 20, 320, 75)):
+            self.log('登录后处于战斗暂停页，点击继续战斗')
+            self.s.click(resume[0])
+            self.s.sleep(2)
+            return True
+        state = auto_state(self.s.image)
+        if state is None:
+            return False
+        waits = self.s._startup_battle_waits = getattr(self.s, '_startup_battle_waits', 0) + 1
+        if waits == 1:
+            self.log('登录后已在战斗中，开启自动战斗并等待结束')
+        if waits > self.STARTUP_BATTLE_WAITS:
+            raise Attention('登录后遇到的战斗长时间没有结束')
+        if state is False:
+            AutoBattle(self.s, self.log).ensure()
+        self.s.sleep(2)
+        return True
 
     def startup_esc_allowed(self):
         sure = [w for w in self.words if w.score >= .9 and w.text.strip()]
@@ -267,7 +298,9 @@ class UI:
     def ready(self):
         """Only advances the recognized title screen; a login page goes to self.login (multi-account only, never typed)."""
         unknown_since = None
-        for _ in range(120):
+        waited = 0
+        while waited < 120:
+            waited += 1
             streak, unknown_since = unknown_since, None   # any recognized or handled screen restarts the wait
             self.read()
             if self.game=='zzz':
@@ -308,6 +341,9 @@ class UI:
                 continue
             if self.startup_loading():
                 self.s.sleep(1)
+                continue
+            if self.startup_battle():
+                waited -= 1   # has its own limit
                 continue
             now = time.monotonic()
             unknown_since = streak or now

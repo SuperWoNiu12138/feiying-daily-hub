@@ -611,9 +611,13 @@ class ZZZDailies:
                 len(self.u.targets('区域信息',(1350,100,1650,210)))==1)
 
     def shortcuts_page(self):
+        # The district cards above scroll and grow (2026-12-28 run db732fb2: 宁息屿 pushed 六分街 to the next page);
+        # the row of places at the bottom stays: both targets plus two of its other entries.
+        others=sum(len(self.u.targets(pattern,rect))==1 for pattern,rect in (
+            ('未来邦布研究室',(110,1000,320,1080)),('吼吼饼铺',(420,1000,610,1080)),('齿轮街',(1640,1000,1790,1080))))
         return (len(self.u.targets('录像店营业点',(980,1000,1280,1080)))==1 and
                 len(self.u.targets('片刻闲',(650,1000,970,1080)))==1 and
-                len(self.u.targets('六分街',(1700,820,1910,940)))==1) or self.shortcuts_grid()
+                (others>=2 or len(self.u.targets('六分街',(1700,820,1910,940)))==1)) or self.shortcuts_grid()
 
     def shortcuts_grid(self):
         anchors=[self.u.targets(pattern,rect) for pattern,rect in (

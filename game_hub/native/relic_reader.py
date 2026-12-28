@@ -14,14 +14,23 @@ from .ui import inside
 STAT_ROWS_BOTTOM = 590
 
 
+def set_effect_line(words):
+    """The 「二件套：…」 line that directly follows the stat rows since the 4.8 client (first seen 2026-12-25), whose
+    detail panel no longer shows the set name; None unless exactly one is read surely."""
+    lines=[w for w in words if re.match(r'二件套\s*[:：]',w.text.strip()) and w.score>=.95 and
+           inside(w,(780,450,1490,720)) and w.box[0]<830]
+    return lines[0] if len(lines)==1 else None
+
+
 def stat_rows_bottom(words):
-    """Lowest y of a stat row: just above the set name, or the calibrated 590 when that is not unique.
+    """Lowest y of a stat row: just above the set name (or the set effect), else the calibrated 590.
 
     The 适配培养目标的优秀遗器 badge pushes every row down (friend's 2026-11-13 frame: rows 474-627, set at 669;
     without it rows 406-557, set at 601), so a fixed bound misses the lower rows."""
     names={entry['set'] for entry in pieces().values()}
     sets=[w for w in words if w.text.strip() in names and w.score>=.95 and inside(w,(780,450,1490,720))]
-    return max(STAT_ROWS_BOTTOM,sets[0].box[1]-3) if len(sets)==1 else STAT_ROWS_BOTTOM
+    end=sets[0] if len(sets)==1 else set_effect_line(words) if not sets else None
+    return max(STAT_ROWS_BOTTOM,end.box[1]-3) if end is not None else STAT_ROWS_BOTTOM
 
 
 def aligned_value_rects(image, label, limit=610):
@@ -225,6 +234,13 @@ def parse_relic(words, *, locked, discarded, states_reliable=True):
         raise Unreadable('遗器部位与独立名称目录不一致，未执行标记',name=title.text.strip(),slot=entry['slot'])
     level=int(slots[0][1][2])
     sets=[w for w in words if w.text.strip()==entry['set'] and inside(w,(780,450,1490,720))]
+    other=[w for w in words if w.text.strip() in {e['set'] for e in pieces().values()} and w.text.strip()!=entry['set']
+           and inside(w,(780,450,1490,720))]
+    if not sets and not other and set_effect_line(words) is not None:
+        # The piece's exact name already gives its set (each name belongs to one set and one slot, and the slot was
+        # checked above). Another set's name on the page refuses; one that is shown but misread ends up among the
+        # stat rows: not reliable.
+        sets=[set_effect_line(words)]
     if len(sets)!=1:
         raise Unreadable('遗器详情未确认套装名称，未执行标记',name=title.text.strip(),slot=entry['slot'])
     set_y=sets[0].box[1]

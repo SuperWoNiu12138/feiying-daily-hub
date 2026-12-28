@@ -51,7 +51,7 @@ def test_programs_taking_the_window_are_regained_at_most_the_limit(monkeypatch, 
         s._regain()
         clock[0] += 40
     assert s.focus.call_count == session_module.PROGRAM_REGAIN_LIMIT
-    with pytest.raises(Attention, match='反复抢走'):
+    with pytest.raises(session_module.WindowContested, match='反复抢走'):    # skipped, never a pause for the user
         s._regain()
     events = (tmp_path / 'focus-events.jsonl').read_text(encoding='utf-8').splitlines()
     assert len(events) == session_module.PROGRAM_REGAIN_LIMIT + 1 and '"user_input": false' in events[0]

@@ -134,8 +134,13 @@ class Attention(ValueError):
 
 
 class WindowTaken(Attention):
-    """The user's own input, or another program again and again, took the game window. The only failure of an
-    ordinary daily item that still pauses for the user; every other one is skipped (user, 2026-12-05)."""
+    """The user's own input took the game window. The only failure of an ordinary daily item that still pauses for
+    the user; every other one is skipped (user, 2026-12-05)."""
+
+
+class WindowContested(Attention):
+    """Another program took the game window again and again with nobody at the PC: the item is skipped like any stuck
+    one (user, 2026-12-28; before, run db732fb2 waited 30 minutes twice and dropped its last four items)."""
 
 
 class Timeout(Attention):
@@ -410,7 +415,7 @@ class Session:
             self.release_left()
             if user:
                 raise WindowTaken('你在操作其他窗口，已暂停并且不再抢前台；处理好后在平台选择继续、跳过或停止' + thief)
-            raise WindowTaken(f'其他程序反复抢走游戏窗口（{PROGRAM_REGAIN_LIMIT} 次），已暂停' + thief)
+            raise WindowContested(f'其他程序反复抢走游戏窗口（{PROGRAM_REGAIN_LIMIT} 次）' + thief)
         self._regained_at = now
         self.focus()
 
@@ -421,9 +426,24 @@ class Session:
             from datetime import datetime
             with open(self.directory / 'focus-events.jsonl', 'a', encoding='utf-8') as sink:
                 sink.write(json.dumps({'at': datetime.now().isoformat(timespec='seconds'), 'foreground': thief,
-                                       'user_input': user}, ensure_ascii=False) + '\n')
+                                       'user_input': user, **self.window_details()}, ensure_ascii=False) + '\n')
         except Exception:
             pass
+
+    def window_details(self):
+        """Whether the game is already in front again, and whose window lies under the mouse: a click that lands on
+        another program's window hands it the foreground (2026-12-28 run db732fb2: a loss at every held attack)."""
+        try:
+            user32 = ctypes.WinDLL("user32", use_last_error=True)
+            user32.GetForegroundWindow.restype = user32.WindowFromPoint.restype = wintypes.HWND
+            user32.WindowFromPoint.argtypes = [wintypes.POINT]
+            point = wintypes.POINT()
+            user32.GetCursorPos(ctypes.byref(point))
+            under = user32.WindowFromPoint(point)
+            return {'game_in_front_again': user32.GetForegroundWindow() == self.hwnd,
+                    'under_mouse': psutil.Process(window_pid(under)).name() if under else None}
+        except Exception:
+            return {}
 
     def reset_regain(self):
         """The user chose to continue or skip: the next foreground loss is again treated as accidental."""

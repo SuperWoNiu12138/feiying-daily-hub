@@ -4,7 +4,7 @@ from ..adapters import desktop_ready
 from ..redact import redact
 from .config import NativeCatalog, NativeConfig, task_items
 from .runtime import WindowsEngine
-from .session import Attention, Cancelled, Session, Unavailable, WindowTaken
+from .session import Attention, Cancelled, Session, Unavailable, WindowContested, WindowTaken
 from .starrail import EquipmentLeft, TrainingNotFull
 
 
@@ -270,6 +270,8 @@ class NativeAdapter:
                             stuck.append(item)
                             if hasattr(session, 'release_left'):
                                 session.release_left()
+                            if isinstance(exc, WindowContested) and hasattr(session, 'reset_regain'):
+                                session.reset_regain()   # the next item starts with its own budget
                             log('未完成：' + item['label'] + '：' + reason + '；已跳过' +
                                 ('，继续剩余项目' if item is not todo[-1] else ''), 'warning', notify=False)
                             break

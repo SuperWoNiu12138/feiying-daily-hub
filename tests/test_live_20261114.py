@@ -35,7 +35,10 @@ def crop(text, score, rects):
 def test_stat_rows_end_above_the_set_name_and_default_to_the_calibrated_band():
     words = badge_words()
     assert stat_rows_bottom(words) == 669-3
-    assert stat_rows_bottom([w for w in words if w.text != '戏梦点星的伶人']) == STAT_ROWS_BOTTOM
+    # Without a set name (client 4.8 no longer shows it) the set effect ends the rows; without both, the band does.
+    unnamed = [w for w in words if w.text != '戏梦点星的伶人']
+    assert stat_rows_bottom(unnamed) == next(w for w in words if w.text.startswith('二件套')).box[1]-3
+    assert stat_rows_bottom([w for w in unnamed if not w.text.startswith('二件套')]) == STAT_ROWS_BOTTOM
     twice = words + [Word('戏梦点星的伶人', (790, 700, 168, 25), .999)]
     assert stat_rows_bottom(twice) == STAT_ROWS_BOTTOM
     # A set name above the calibrated band never narrows it.

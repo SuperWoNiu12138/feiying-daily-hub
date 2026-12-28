@@ -1,2 +1,2 @@
 """Single source of the release version (tags are v<VERSION>)."""
-VERSION = "1.0.115"
+VERSION = "1.0.116"

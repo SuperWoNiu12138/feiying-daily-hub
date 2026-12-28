@@ -313,7 +313,8 @@ def test_inactive_label_box_reaching_icon_column_without_glyph_is_reread():
 
 
 def test_wrong_set_or_slot_and_unknown_icon_are_protected():
-    for words in [[w for w in fixture_words() if w.text!='戏梦点星的伶人'],
+    for words in [[Word('晨昏交界的翔鹰',w.box,w.score) if w.text=='戏梦点星的伶人' else w for w in fixture_words()],
+                  [w for w in fixture_words() if w.text!='戏梦点星的伶人' and not w.text.startswith('二件套')],
                   [Word('头部+0',w.box,w.score) if w.text=='手部+0' else w for w in fixture_words()]]:
         with pytest.raises(Attention):parse_relic(words,locked=False,discarded=False)
     item=parse_relic(fixture_words(),locked=False,discarded=False,states_reliable=False)

@@ -8,7 +8,7 @@ import pytest
 
 from game_hub.native.adapter import NativeAdapter
 from game_hub.native.config import NativeCatalog, NativeConfig
-from game_hub.native.session import Attention, WindowTaken
+from game_hub.native.session import Attention, WindowContested, WindowTaken
 from game_hub.service import Hub
 from game_hub.store import Conflict, Store
 from game_hub.worker import execute_one
@@ -111,7 +111,7 @@ def test_no_answer_within_the_budget_keeps_the_old_skip_and_go_on(tmp_path, monk
     def execute(task):
         executed.append(task)
         if task == 'shop':
-            raise WindowTaken('其他程序反复抢走游戏窗口（5 次），已暂停')
+            raise WindowTaken('你在操作其他窗口，已暂停并且不再抢前台')
         return '已确认'
     session = session_fixture()
     monkeypatch.setattr('game_hub.native.adapter.desktop_ready', lambda: (True, ''))
@@ -124,6 +124,28 @@ def test_no_answer_within_the_budget_keeps_the_old_skip_and_go_on(tmp_path, monk
     assert session.deadline > 1000.0           # waiting does not eat the run's game-time budget
     logs = [e['message'] for e in store.events(claimed['id'])]
     assert any('没有收到处理选择' in m for m in logs)
+
+
+def test_another_program_taking_the_window_skips_the_item_without_waiting(tmp_path, monkeypatch):
+    # 2026-12-28 run db732fb2: 清体力 and 录像店 each waited 30 minutes for an answer at 5 am, then the run dropped the rest.
+    store, claimed = queued(tmp_path, 'contested')
+    executed = []
+    def execute(task):
+        executed.append(task)
+        if task in ('shop', 'daily'):
+            raise WindowContested('其他程序反复抢走游戏窗口（5 次）')
+        return '已确认'
+    session = session_fixture()
+    session.reset_regain = Mock()
+    monkeypatch.setattr('game_hub.native.adapter.desktop_ready', lambda: (True, ''))
+    def never(_): raise AssertionError('waited for the user')
+    adapter = NativeAdapter(store, lambda *_: session, lambda *_: SimpleNamespace(execute=execute), sleep=never)
+    execute_one(store, adapter, claimed, lambda: False)
+    assert executed == ['shop', 'daily', 'pass']
+    assert session.reset_regain.call_count == 2          # each next item has its own budget
+    result = store.run(claimed['id'])
+    assert [i['status'] for i in result['items']] == ['needs_attention', 'needs_attention', 'succeeded']
+    assert '其他程序反复抢走游戏窗口' in result['message']
 
 
 def test_resolve_only_accepts_a_paused_item(tmp_path):

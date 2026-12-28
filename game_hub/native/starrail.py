@@ -3,7 +3,7 @@ import re
 
 from . import pass_season
 from .colour import hue_share
-from .session import Attention, WindowTaken
+from .session import Attention, WindowContested, WindowTaken
 from .ui import inside
 from .stages import confirmed_challenge, stage_target
 from .navigation import Navigation
@@ -234,7 +234,7 @@ class StarRail:
                 self._synth_tried = True
                 try:
                     self.u.log(self.synthesize())
-                except WindowTaken:
+                except (WindowTaken, WindowContested):
                     raise
                 except Attention as exc:
                     # Not synthesized (or not verified): the training stays short and is reported as such.
